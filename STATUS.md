@@ -27,7 +27,3 @@
 ## Sebelum mengajukan
 - Paten S00202603129: cek status terbaru (ada tenggat perbaikan sekitar 29 Oktober 2026).
 - ISBN: penerbit terdaftar, surat permohonan berstempel, halaman judul dan baliknya, kata pengantar, daftar isi, tautan katalog di situs penerbit. Cek ulang syarat di isbn.perpusnas.go.id.
-
-## Keadaan repositori
-- 28 Desember: main berisi .md lama, DOCX/PDF 63 halaman, serta buku-donatjs-lengkap.zip dan buku-donatjs.patch di akar.
-- Setelah versi 141 halaman masuk, kedua berkas zip dan patch itu dapat dihapus.
