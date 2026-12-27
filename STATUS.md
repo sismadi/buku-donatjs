@@ -1,0 +1,29 @@
+# STATUS — per 27 Desember 2026
+
+## Selesai di naskah
+- Halaman awal, 8 bab, Lampiran A–C (termasuk 127 template), glosarium, daftar pustaka, tentang penulis, sinopsis.
+- Koreksi PWA/offline: Pernyataan Pengungkapan, Bab 1.2, 1.3, 3.2, 4.3.
+- Bab 1.5: Login dan SSO, usulan login berbasis peran dan server SSO.
+- Bab 1.6: notifikasi, CSV, komponen SVG. Latihan menjadi 1.7.
+- Tabel Bab 1.4 dan Bab 7 disesuaikan.
+
+## Berkas lain yang sudah diberikan (belum dikonfirmasi diunggah)
+- index.html (donatjs-app): FAQ "Perlu internet?" diperbarui.
+- README.md (donatjs-kit): paragraf koneksi internet diperbarui.
+
+## Dibatalkan
+- SSO sebagai aplikasi ke-128, login admin universal, dan menghubungkan 127 aplikasi ke SSO.
+
+## Belum selesai
+1. Review isi oleh penulis.
+2. Isi kurung siku: penerbit, kota, tanggal, penyunting, ISBN, ukuran, jumlah halaman.
+3. Verifikasi rujukan: Bangor, Brooke, Krueger, Runeson, UU PDP, RFC 7519, RFC 7636, OpenID Connect Core; serta detail Zenodo, DataCite, CFF.
+4. Pastikan Permendikbudristek 39/2021 masih berlaku.
+5. Cek status terbaru paten S00202603129 (ada tenggat perbaikan sekitar 29 Oktober 2026).
+6. Uji mode pesawat (Niaga, Antrian, Kasir).
+7. Ketebalan: perkiraan awal sekitar 30 halaman A5 sebelum tambahan; belum dihitung ulang. Perdalam Bab 4, 6, 7.
+8. Laman app.donat.id (index.html) masih mencantumkan login sebagai "Belum ada".
+9. ISBN: penerbit terdaftar, surat permohonan berstempel, halaman judul dan baliknya, kata pengantar, daftar isi, tautan katalog di situs penerbit. Cek ulang syarat di isbn.perpusnas.go.id.
+
+## Langkah berikut yang disarankan
+Ekspor naskah ke PDF, hitung halaman, review, lalu perdalam bab yang tipis.

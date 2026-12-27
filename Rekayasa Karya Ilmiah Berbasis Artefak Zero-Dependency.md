@@ -1,0 +1,648 @@
+# Rekayasa Karya Ilmiah Berbasis Artefak Zero-Dependency
+
+**Panduan Penulisan Akademik dengan 127 Template Aplikasi DonatJS**
+
+Wawan Sismadi, S.Kom., M.Kom. · Naskah review, Desember 2026
+
+## Halaman Judul
+
+**REKAYASA KARYA ILMIAH BERBASIS ARTEFAK ZERO-DEPENDENCY**
+
+Panduan Penulisan Akademik dengan 127 Template Aplikasi DonatJS
+
+Untuk mahasiswa S1, S2, S3, dan dosen pembimbing
+
+Wawan Sismadi, S.Kom., M.Kom.
+
+&#91;NAMA PENERBIT\] · \[KOTA\] · 2027
+
+## Halaman Hak Cipta
+
+**Rekayasa Karya Ilmiah Berbasis Artefak Zero-Dependency: Panduan Penulisan Akademik dengan 127 Template Aplikasi DonatJS**
+
+| Unsur | Keterangan |
+| --- | --- |
+| Penulis | Wawan Sismadi |
+| Penyunting | \[NAMA PENYUNTING\] |
+| Penata letak | \[NAMA\] |
+| Desain sampul | \[NAMA\] |
+| Penerbit | \[NAMA, ALAMAT, SUREL, SITUS PENERBIT\] |
+| Cetakan | Pertama, \[BULAN\] 2027 |
+| Ukuran dan tebal | \[UKURAN\] cm; \[JUMLAH\] halaman |
+| ISBN | \[diisi setelah diterbitkan Perpusnas\] |
+
+Hak cipta © 2027 Wawan Sismadi. Dilarang memperbanyak sebagian atau seluruh isi buku tanpa izin tertulis dari pemegang hak, kecuali untuk kutipan yang diizinkan peraturan perundang-undangan.
+
+DonatJS adalah merek terdaftar atas nama PT Sismadi Langit Solusi (IDM001514641). Perlindungan merek tidak berarti pengesahan mutu teknis maupun ilmiah atas aplikasi yang dibahas.
+
+## Kata Pengantar
+
+Karya ilmiah di bidang rekayasa perangkat lunak dan sistem informasi sering terjebak pada dua kutub. Di satu sisi, waktu peneliti habis untuk merakit ulang formulir, tabel, dan laporan dasar. Di sisi lain, artefak yang dipakai ulang disajikan seolah-olah seluruhnya karya baru, tanpa keterlacakan versi, tanpa batas validitas, dan tanpa pengungkapan kepentingan.
+
+Buku ini menawarkan jalan tengah. Template aplikasi DonatJS dipakai sebagai **artefak awal**, lalu peneliti diminta membuktikan dengan jujur apa yang ia tambahkan, apa yang ia uji, dan apa yang tidak dapat ia klaim. Gagasan dasarnya sederhana: penggunaan ulang itu sah, asalkan terlihat.
+
+Pembaca yang dituju adalah mahasiswa penyusun skripsi, tesis, dan disertasi, dosen pembimbing, serta penguji dan mitra bestari yang perlu menilai naskah berbasis artefak. Buku ini dapat dibaca berurutan atau dipakai sebagai rujukan per bab.
+
+Penulis adalah pencipta DonatJS dan pemilik PT Sismadi Langit Solusi. Pembaca perlu mengetahui hal ini sejak halaman pertama dan menimbang isi buku dengan kesadaran tersebut.
+
+Kritik dan koreksi sangat diharapkan untuk edisi berikutnya.
+
+&#91;KOTA\], \[TANGGAL\]
+
+Wawan Sismadi
+
+## Pernyataan Pengungkapan
+
+**Konflik kepentingan.** Penulis adalah pencipta DonatJS, pemilik PT Sismadi Langit Solusi yang memegang merek DonatJS, dan menawarkan template yang dibahas secara komersial. Buku ini bukan evaluasi independen.
+
+**Kekayaan intelektual.** Merek DonatJS terdaftar (IDM001514641). Sistem rendering antarmuka web berbasis dokumen data terstruktur masih berstatus **permohonan** paten sederhana (S00202603129) dan belum boleh disebut telah diberi paten. Hak cipta DonatJS Kit tercatat dengan nomor EC002026252456.
+
+**Bantuan kecerdasan artifisial.** Draf naskah disusun dengan bantuan asisten AI (Claude, Anthropic) berdasarkan kerangka dari penulis. Penulis bertanggung jawab penuh untuk memeriksa, menyunting, dan memverifikasi seluruh isi. AI tidak dicantumkan sebagai penulis.
+
+**Keadaan informasi.** Uraian tentang katalog app.donat.id merujuk pada isi laman yang diakses 27 Desember 2026. Katalog dan fiturnya dapat berubah. Uraian PWA merujuk pada kode repositori sismadi/donatjs-app, sismadi/donatjs-kit, dan sismadi/donatjs-sso bertanggal 26 Desember 2026.
+
+## Daftar Isi
+
+- Bab 1. Anatomi Artefak DonatJS dalam Konteks Riset
+- Bab 2. Etika Kepenulisan, Salami Slicing, dan Konflik Kepentingan
+- Bab 3. Sitasi Perangkat Lunak: DataCite, Crossref, dan ORCID
+- Bab 4. Perumusan Judul, Masalah, dan Batasan per Jenjang
+- Bab 5. Metodologi Evaluasi
+- Bab 6. Struktur Naskah, Pelaporan Artefak, dan Reproduksibilitas
+- Bab 7. Pemetaan Sebelas Kelompok Katalog ke Topik Riset
+- Bab 8. Contoh Lengkap: Rancangan Penelitian Aplikasi Antrian
+- Lampiran A. CITATION.cff, Matriks Modifikasi, dan CHANGELOG Riset
+- Lampiran B. Daftar Periksa Pra-Submit
+- Lampiran C. Katalog 127 Template
+- Glosarium
+- Daftar Pustaka
+- Tentang Penulis
+- Sinopsis
+
+## Bab 1. Anatomi Artefak DonatJS dalam Konteks Riset
+
+Setelah membaca bab ini, pembaca diharapkan dapat menjelaskan susunan sebuah template DonatJS, membedakan artefak rekayasa dari sistem produksi, dan menyatakan batas arsitektur secara tepat.
+
+### 1.1 Katalog sebagai titik awal
+
+Katalog di app.donat.id memuat 127 aplikasi dalam sebelas bidang, mulai dari kasir, antrean, dan perpustakaan hingga klinik, sekolah, dan desa. Setiap aplikasi menyediakan alur kerja yang lazim: tabel dengan pencarian dan filter, formulir tambah-ubah-hapus, perpindahan status, cetak, laporan dan dasbor, serta ekspor dan impor CSV.
+
+### 1.2 Tiga berkas per aplikasi
+
+Satu aplikasi terdiri atas tiga berkas utama berukuran total sekitar 10–14 KB, ditambah sw.js satu baris untuk kemampuan PWA:
+
+| Berkas | Fungsi | Contoh pada aplikasi Antrian |
+| --- | --- | --- |
+| index.html | Kerangka halaman dan pemuat | index.html |
+| config.js | Nama, organisasi, kolom, status, laporan, menu | config.js |
+| berkas data | Data awal atau contoh | antrian.data.js |
+
+CSS dan JavaScript bersama **tidak** berada di dalam tiga berkas tersebut. Keduanya dimuat dari kit.donat.id. Potongan konfigurasi berikut memperlihatkan bentuk pengaturannya (dipersingkat):
+
+```js
+var appInfo = {
+  "nama": "Antrian",
+  "organisasi": "Kantor Contoh",
+  "prefix": "antrian",
+  "warna": {"Menunggu": "#e0a100", "Dipanggil": "#2b9fc9"}
+};
+```
+
+### 1.3 Arti “zero-dependency” secara tepat
+
+Dalam buku ini, **zero-dependency** berarti aplikasi tidak bergantung pada pustaka atau kerangka pihak ketiga, proses build, server aplikasi, maupun basis data terpusat. Istilah ini **tidak** berarti tanpa ketergantungan apa pun. Ada tiga ketergantungan yang wajib dicatat peneliti:
+
+1. **Kit jarak jauh.** Tampilan dan kerangka program dimuat dari kit.donat.id, sehingga kunjungan pertama memerlukan internet. Setelah itu, service worker (sw.js yang memuat pwa/sw-kit.js) menyimpan cangkang aplikasi dan berkas kit, sehingga aplikasi dapat dibuka offline. Strateginya jaringan dulu: cache dipakai saat jaringan gagal atau lebih lambat dari 4 detik. Uji perilaku ini pada perangkat studi sebelum mengklaimnya.
+2. **Peramban.** Perilaku aplikasi mengikuti mesin peramban, versinya, dan pengaturan privasinya.
+3. **Penyimpanan lokal.** Data disimpan di localStorage perangkat, sekitar 5 MB per alamat situs. Aplikasi pada asal (origin) yang sama berbagi ruang tersebut.
+
+### 1.4 Artefak rekayasa, bukan sistem tervalidasi
+
+Dalam penulisan ilmiah, 127 aplikasi diposisikan sebagai **artefak rekayasa** (software artifacts). Jumlah tersebut bukan 127 sistem produksi yang telah tervalidasi secara hukum, klinis, atau keuangan. Keberadaan demo yang berjalan membuktikan kelayakan teknis dasar, bukan kegunaan, keamanan, atau kepatuhan.
+
+| Kekuatan untuk riset | Keterbatasan bawaan |
+| --- | --- |
+| Scaffolding cepat dan struktur konsisten antarmodul | Login dan SSO bersifat opsional dan setara demo, bukan kontrol akses yang aman |
+| Kode kecil dan mudah diinspeksi | Data tidak tersinkron antarperangkat |
+| Eksperimen sisi klien tanpa infrastruktur server | Belum ada unggah berkas serta ekspor PDF atau Excel |
+| Perbandingan antardomain dengan kerangka sama | Notifikasi hanya di dalam aplikasi; belum ada push, real-time, dan integrasi API |
+| Data dapat dipindahkan lewat CSV | Belum ada nomor otomatis dan pengurangan stok otomatis |
+
+Template cocok untuk prototipe, pembelajaran, dan pemakaian satu perangkat atau satu petugas. Untuk data pribadi sensitif, rekam medis, atau transaksi berisiko tinggi, diperlukan lapisan tambahan yang dirancang dan diuji tersendiri.
+
+### 1.5 Login dan Single Sign-On (SSO)
+
+DonatJS Kit menyediakan login (auth.js) dan SSO sebagai modul opsional. Aplikasi DonatJS SSO (repositori sismadi/donatjs-sso) menjadi portal satu akun, dengan peran, menu per peran, delegasi, dan pengaturan akses per aplikasi. Pada konfigurasi per 26 Desember 2026, klien yang terdaftar adalah DonatJS Learn dan Niaga. Ke-127 template di app.donat.id belum mengaktifkan login atau SSO secara bawaan.
+
+Dokumentasi kit menyatakan fitur ini hanya untuk demo dan prototipe:
+
+- Token SSO tidak bertanda tangan sehingga dapat dipalsukan.
+- Akun disimpan di penyimpanan peramban, dan setiap perangkat memiliki akunnya sendiri.
+- Pembatasan hak akses berlaku di antarmuka, bukan di server, sehingga dapat dilewati lewat konsol peramban.
+
+Penelitian boleh mengevaluasi alur dan kegunaan SSO, tetapi tidak boleh mengklaimnya sebagai pengamanan data nyata. Kontrol akses sungguhan memerlukan server dan token bertanda tangan.
+
+#### Kemungkinan pengembangan: login berbasis peran
+
+Portal SSO sudah mencontohkan tiga peran. Template dapat dikembangkan mengikuti pola yang sama. Tabel berikut adalah usulan, bukan fitur yang sudah aktif pada 127 template.
+
+| Peran | Contoh hak akses |
+| --- | --- |
+| Admin | Seluruh menu, kelola pengguna, aplikasi, dan hak akses |
+| Operator | Tugas layanan harian, ditambah hak yang didelegasikan untuk jangka waktu tertentu |
+| Pengguna | Data miliknya sendiri dan menu yang diizinkan |
+
+Karena token saat ini tidak bertanda tangan, peran istimewa sebaiknya memakai login lokal pada versi demo. Kit menyediakan pengaturan peranDitolak untuk itu.
+
+#### Kemungkinan pengembangan: server SSO
+
+Untuk pemakaian nyata, penerbit identitas perlu dipindahkan dari peramban ke server. Rancangan ini belum diimplementasikan. Komponen minimalnya:
+
+- Autentikasi dan penyimpanan hash kata sandi di server.
+- Protokol baku seperti OpenID Connect dengan alur authorization code dan PKCE.
+- Token bertanda tangan (misalnya JWT) yang diperiksa penerbit, audiens, dan masa berlakunya.
+- Pemeriksaan peran di server pada setiap permintaan data.
+- Pencabutan sesi, pembatasan percobaan login, dan log audit.
+
+Login di server saja tidak melindungi data yang tetap berada di localStorage. Data yang memerlukan kontrol akses harus ikut disimpan dan diperiksa di server. Akibatnya, aplikasi tidak lagi tanpa backend, dan perilaku offline perlu dirancang serta diuji ulang. Perbandingan antara SSO sisi klien dan server SSO dapat menjadi topik penelitian S2.
+
+### 1.6 Komponen Bersama: Notifikasi, CSV, dan SVG
+
+Komponen berikut berasal dari DonatJS Kit, sehingga dalam naskah penelitian dicatat sebagai bagian bawaan, bukan kontribusi peneliti.
+
+#### Notifikasi dan PWA
+
+Kit menyediakan notifikasi di dalam aplikasi (notif.js): ikon lonceng, penanda jumlah belum dibaca, dan daftar pemberitahuan. Isinya dihitung dari baris data yang berstatus menunggu tindakan, ditambah pesan masuk bila modul pesan dimuat. Status sudah dibaca disimpan di localStorage.
+
+Service worker pada PWA membuka kemungkinan notifikasi sistem, tetapi per 26 Desember 2026 kit belum mengimplementasikannya. Pengembangannya memerlukan izin pengguna dan penanganan notifikasi pada service worker. Pengiriman saat aplikasi tertutup (Web Push) juga memerlukan server pengirim. Dukungan perlu diuji per peramban dan perangkat.
+
+#### Ekspor dan impor CSV
+
+- Ekspor memakai pemisah titik koma dan UTF-8 dengan BOM.
+- Impor mengenali koma, titik koma, dan tab, dengan batas 500 baris dan 1 MB per berkas.
+- Nilai angka dan tanggal divalidasi saat impor.
+- Teks yang diawali =, +, -, atau @ diberi tanda petik saat ekspor agar tidak dijalankan sebagai rumus.
+
+Perilaku ini dapat diuji dengan skenario pada Bab 8.5.
+
+#### Komponen bersama SVG
+
+Ikon ditulis sebagai elemen gambar yang otomatis diganti menjadi SVG oleh svg/svg.js, dengan data dari svg/svg.data.js. Format atributnya adalah nama/ukuran/warna/opasitas/animasi; bagian setelah nama bersifat opsional.
+
+```html
+<img data-src="?bel/32x32" alt="Notifikasi">
+<img data-src="?house/48/#22c55e" alt="Beranda">
+<img data-gen="kasir/0/prop" alt="Ilustrasi kasir">
+```
+
+Baris ketiga memakai generator ilustrasi (svg/gen.js) dengan format slug/varian/mode. Ikon baru dapat ditambahkan sebagai nama dan data path di svg.data.js. Karena warna ikon mengikuti variabel tema, satu pustaka dapat dipakai lintas aplikasi. Manfaat terhadap ukuran berkas atau kecepatan perlu diukur, bukan diasumsikan.
+
+### 1.7 Latihan
+
+Buka satu demo. Catat berkas yang dimuat peramban, lokasi penyimpanan data, dan tiga hal yang tidak dapat dilakukan aplikasi itu. Catatan ini adalah bahan awal subbab keterbatasan.
+
+## Bab 2. Etika Kepenulisan, Salami Slicing, dan Konflik Kepentingan
+
+Memakai template milik sendiri atau milik pembimbing bukan pelanggaran etika selama transparansi dijaga. Rujukan nasional yang perlu diperiksa pembaca adalah Permendikbudristek Nomor 39 Tahun 2021 tentang integritas akademik beserta peraturan perguruan tinggi masing-masing.
+
+### 2.1 Plagiasi dan atribusi kabur
+
+Pisahkan secara eksplisit empat lapisan berikut di dalam naskah:
+
+1. Bagian bawaan kit DonatJS.
+2. Konfigurasi dan data bawaan template.
+3. Pustaka atau layanan pihak ketiga yang ditambahkan.
+4. Kode, konfigurasi, model, dan data yang dibuat peneliti.
+
+Mengubah nama organisasi dan warna adalah **kustomisasi**, bukan kontribusi penelitian. Kontribusi muncul dari pertanyaan yang dijawab, mekanisme yang dirancang, atau bukti yang dihasilkan.
+
+### 2.2 Salami slicing dan inflasi DOI
+
+Memecah 127 aplikasi menjadi 127 DOI untuk mengejar makalah yang hampir identik menurunkan kredibilitas. Gunakan satu DOI konsep untuk katalog atau bundel, lalu DOI versi hanya untuk rilis yang benar-benar diuji.
+
+Sebelum memecah penelitian menjadi dua makalah, ajukan tiga pertanyaan. Apakah pertanyaan penelitiannya berbeda? Apakah data atau buktinya berbeda? Apakah pembaca makalah kedua memperoleh pengetahuan baru tanpa membaca ulang hal yang sama? Jika dua jawaban adalah tidak, gabungkan.
+
+### 2.3 Konflik kepentingan peran ganda
+
+Ketika pembimbing sekaligus pencipta artefak mengevaluasinya bersama mahasiswa, ada risiko bias konfirmasi dan tekanan sosial pada responden. Kendalikan dengan cara berikut:
+
+- Tetapkan hipotesis, metrik, dan kriteria keberhasilan **sebelum** data dikumpulkan.
+- Gunakan instrumen baku dan tugas objektif, bukan hanya persepsi.
+- Libatkan pengumpul atau penganalisis data yang tidak terlibat dalam pembuatan artefak bila memungkinkan.
+- Anonimkan data dan hindari merekrut mahasiswa yang sedang dinilai oleh peneliti.
+- Laporkan hasil negatif.
+- Cantumkan pernyataan Competing Interests dan peran CRediT.
+
+Contoh pernyataan: “Penulis kedua adalah pencipta DonatJS dan pemilik perusahaan yang menawarkannya secara komersial. Ia tidak terlibat dalam rekrutmen responden maupun penilaian tugas.” Cantumkan hanya jika kalimat tersebut benar.
+
+### 2.4 Persetujuan responden dan data pribadi
+
+Penelitian yang melibatkan manusia memerlukan persetujuan berdasarkan informasi (informed consent) dan, bila disyaratkan institusi, persetujuan etik. Pengolahan data pribadi perlu memperhatikan Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi. Gunakan data fiktif untuk demonstrasi. Jangan memasukkan data nyata pasien atau warga ke template tanpa kontrol akses.
+
+### 2.5 Penggunaan AI generatif
+
+Ungkapkan alat yang dipakai dan untuk apa. AI tidak dapat menjadi penulis karena tidak dapat memikul tanggung jawab. Periksa setiap rujukan hasil AI ke sumber aslinya. Kebijakan jurnal berbeda-beda, jadi baca petunjuk penulis sebelum mengirim.
+
+## Bab 3. Sitasi Perangkat Lunak: DataCite, Crossref, dan ORCID
+
+Kredibilitas dibangun dengan memisahkan fungsi pengenal yang saling merujuk.
+
+| Pengenal | Umumnya untuk | Yang dikunci |
+| --- | --- | --- |
+| DOI DataCite (misalnya via Zenodo atau Figshare) | Perangkat lunak dan data | Snapshot kode, konfigurasi, lisensi, versi |
+| DOI Crossref (via jurnal atau prosiding) | Naskah ilmiah | Metode, eksperimen, temuan |
+| ORCID iD | Orang | Identitas penulis dan daftar karyanya |
+
+### 3.1 Concept DOI dan Version DOI
+
+Zenodo menyediakan DOI konsep yang mewakili seluruh versi dan DOI versi untuk satu rilis. Gunakan DOI konsep untuk menyebut DonatJS secara umum. Gunakan DOI versi untuk eksperimen. Jika belum ada DOI, cantumkan tag rilis dan hash commit, lalu arsipkan salinannya.
+
+### 3.2 Arsipkan juga kit-nya
+
+Karena kit dimuat dari kit.donat.id, mengarsipkan tiga berkas template saja **tidak cukup**. Isi kit di alamat tersebut dapat berubah setelah eksperimen, dan service worker yang mengutamakan jaringan akan mengambil versi baru saat perangkat online. Variabel self.donatKit di sw.js dapat mengarahkan cache ke salinan kit lain; alamat di index.html juga harus diganti. Paket replikasi harus memuat salinan kit persis seperti yang diuji, sepanjang lisensinya mengizinkan, beserta checksum SHA-256. Arahkan template uji ke salinan lokal itu.
+
+### 3.3 Relasi metadata
+
+| Relasi DataCite | Contoh pemakaian |
+| --- | --- |
+| IsSupplementTo | Arsip kode melengkapi artikel |
+| References | Artefak studi merujuk karya lain |
+| IsPartOf | Modul merupakan bagian dari bundel |
+| IsDerivedFrom | Artefak studi diturunkan dari template |
+
+### 3.4 Format sitasi artefak
+
+Pola umum (sesuaikan dengan gaya jurnal):
+
+> &#91;Penulis\]. (\[Tahun\]). \[Judul perangkat lunak\] (Versi \[x.y.z\]) \[Perangkat lunak\]. \[Repositori\]. https://doi.org/\[DOI\]
+
+Prinsip sitasi perangkat lunak FORCE11 menekankan pengakuan, pengenal unik, persistensi, aksesibilitas, dan kekhususan versi (Smith dkk., 2016). Hindari menjadikan URL repositori mentah atau tangkapan layar mesin pencari sebagai satu-satunya rujukan.
+
+### 3.5 Sinkronisasi ORCID
+
+Pastikan setiap penulis memiliki ORCID iD, cantumkan di naskah dan di metadata arsip, lalu periksa apakah entri perangkat lunak dan publikasi muncul di profil. Sinkronisasi otomatis tidak selalu terjadi, sehingga perlu dicek manual.
+
+## Bab 4. Perumusan Judul, Masalah, dan Batasan per Jenjang
+
+Judul harus mencerminkan porsi rekayasa dan porsi pembuktian, bukan menyalin nama template.
+
+| Jenjang | Fokus utama | Pola judul | Batasan wajib |
+| --- | --- | --- | --- |
+| S1 (skripsi) | Adaptasi domain, usability, alur CSV dan cetak | Adaptasi Alur Kerja \[Domain\] Berbasis Template DonatJS dan Evaluasi Kebergunaannya | Sebutkan modul yang diubah dan yang bawaan |
+| S2 (tesis) | Perbandingan arsitektur, efisiensi, adopsi | Analisis Efisiensi Sisi Klien dan Faktor Adopsi Aplikasi Berbasis Konfigurasi pada \[Konteks\] | Ada baseline setara atau instrumen kuantitatif tervalidasi |
+| S3 (disertasi) | Kebaruan model atau mekanisme, generalisasi | Model Rendering dan Validasi Artefak Sisi Klien Berbasis Dokumen Terstruktur untuk \[Masalah\] | Argumentasi teoretis, ancaman validitas, artefak terarsip |
+
+Tabel ini panduan umum. Ketentuan program studi dan promotor tetap berlaku.
+
+### 4.1 Dari keluhan ke masalah penelitian
+
+Keluhan seperti “pencatatan masih manual” belum merupakan masalah penelitian. Naikkan bertahap:
+
+1. **Gejala:** petugas mencatat antrean di kertas.
+2. **Masalah praktis:** rekap harian lambat dan sering salah.
+3. **Kesenjangan pengetahuan:** belum diketahui apakah aplikasi berbasis konfigurasi tanpa server menurunkan waktu dan kesalahan rekap pada petugas non-teknis.
+4. **Pertanyaan penelitian:** “Seberapa besar perbedaan waktu penyelesaian dan tingkat kesalahan rekap antara pencatatan kertas dan aplikasi Antrian hasil adaptasi?”
+
+### 4.2 Rumus batasan
+
+Batasan yang baik menyebut template dan versi, konteks pengguna, perangkat, hal yang diukur, dan hal yang tidak diklaim. Contoh: “Penelitian menguji template Antrian versi \[tag\] yang diadaptasi untuk satu loket layanan pada satu perangkat. Penelitian tidak menguji pemakaian multi-petugas, sinkronisasi data, atau keamanan terhadap penyerang yang menguasai perangkat.”
+
+### 4.3 Kesalahan umum pada judul
+
+- Menulis “Sistem Informasi Terintegrasi” padahal data tidak tersinkron antarperangkat.
+- Menulis “aman” tanpa model ancaman.
+- Menulis “offline” tanpa menyebut syarat pemuatan pertama dan hasil uji pada perangkat studi.
+- Menulis “model baru” untuk perubahan label dan warna.
+
+## Bab 5. Metodologi Evaluasi
+
+Agar naskah tidak terbaca sebagai brosur fitur, pilih jalur evaluasi yang menjawab pertanyaan penelitian.
+
+### 5.1 Design Science Research sebagai payung
+
+Penelitian berbasis artefak dapat dibingkai dengan Design Science Research (Hevner dkk., 2004). Peffers dkk. (2007) menyusun prosesnya dalam enam aktivitas:
+
+| Aktivitas | Penerapan pada template DonatJS |
+| --- | --- |
+| Identifikasi masalah dan motivasi | Observasi alur kerja nyata dan data awal |
+| Penetapan tujuan solusi | Metrik keberhasilan yang terukur |
+| Perancangan dan pengembangan | Adaptasi template; dokumentasi perubahan |
+| Demonstrasi | Penggunaan pada skenario nyata atau simulasi |
+| Evaluasi | Pengujian tugas, kinerja, atau audit teknis |
+| Komunikasi | Naskah, arsip kode, paket replikasi |
+
+### 5.2 Studi perilaku dan usability
+
+Ukur performa dan persepsi secara terpisah.
+
+| Metrik | Definisi operasional |
+| --- | --- |
+| Task completion rate | Tugas selesai benar tanpa bantuan / tugas yang dicoba |
+| Time-on-task | Detik dari instruksi dibaca sampai tugas dinyatakan selesai |
+| Error rate | Jumlah kesalahan / jumlah peluang kesalahan yang didefinisikan |
+| Integritas impor-ekspor | Sel yang identik setelah ekspor lalu impor / total sel |
+| SUS | System Usability Scale, 10 butir, skor 0–100 |
+
+**Penskoran SUS** (Brooke, 1996). Untuk butir bernomor ganjil, kurangi jawaban dengan 1. Untuk butir bernomor genap, kurangkan jawaban dari 5. Jumlahkan lalu kalikan 2,5. Skor SUS **bukan persentase**. Gunakan terjemahan Indonesia yang telah diuji validitasnya dan sebutkan sumbernya. Tafsiran kata sifat dapat merujuk Bangor dkk. (2008).
+
+Ukuran sampel harus diberi alasan: analisis daya (power analysis) untuk uji hipotesis, atau argumen saturasi untuk studi formatif. Jangan menyalin angka “30 responden” tanpa alasan.
+
+### 5.3 Evaluasi arsitektur dan kinerja
+
+Bandingkan dengan baseline yang **setara fungsinya**. Ukur ukuran transfer (termasuk kit, bukan hanya tiga berkas), waktu muat pertama dan kunjungan ulang, pemakaian memori, serta perilaku saat jaringan terputus. Kunci perangkat, peramban, dan kondisi jaringan. Ulangi pengukuran dan laporkan median serta sebarannya.
+
+Ukuran 10–14 KB per aplikasi tidak boleh dibandingkan langsung dengan ukuran total aplikasi lain yang sudah memuat kerangkanya.
+
+### 5.4 Kajian keamanan terukur
+
+Hindari klaim umum. Tulis model ancaman: aset, pelaku, jalur serangan, dan yang di luar lingkup.
+
+| Vektor | Pertanyaan uji |
+| --- | --- |
+| Injeksi lewat formulir atau CSV | Apakah teks berisi HTML atau skrip ditampilkan sebagai teks? |
+| Injeksi formula CSV | Apakah sel berawalan =, +, -, atau @ dinetralkan saat diekspor ke lembar kerja? |
+| Penyimpanan lokal | Siapa yang dapat membaca localStorage pada perangkat bersama? |
+| Asal bersama | Dapatkah satu aplikasi membaca data aplikasi lain pada origin yang sama? |
+| Rantai pasok kit | Apa dampaknya jika berkas kit di server diubah? Apakah integritasnya diverifikasi? |
+| Kehilangan data | Apa yang terjadi saat data peramban dihapus atau kuota penuh? |
+
+Skrip dari kit berjalan dengan hak penuh halaman. Untuk penggunaan nyata, pertimbangkan hosting kit sendiri dengan versi terkunci atau Subresource Integrity. Lakukan pengujian hanya pada sistem yang Anda miliki atau yang izinnya Anda pegang.
+
+### 5.5 Analisis data
+
+Tentukan uji sebelum melihat hasil. Untuk perbandingan dua kondisi pada orang yang sama, uji-t berpasangan dipakai bila selisihnya mendekati normal, atau Wilcoxon signed-rank bila tidak. Laporkan ukuran efek dan interval kepercayaan, bukan hanya nilai p. Acak urutan kondisi untuk mengurangi efek belajar. Untuk studi kasus, triangulasikan observasi, wawancara, dan log (Runeson & Höst, 2009).
+
+## Bab 6. Struktur Naskah, Pelaporan Artefak, dan Reproduksibilitas
+
+### 6.1 Struktur artikel
+
+1. **Pendahuluan:** masalah domain, kesenjangan, tujuan, dan kontribusi.
+2. **Tinjauan pustaka dan posisi artefak:** software reuse (Krueger, 1992), arsitektur sisi klien, dan rujukan artefak DonatJS.
+3. **Metode dan konfigurasi artefak:** identitas template, versi atau DOI, matriks perubahan, skenario uji, etika, dan bias.
+4. **Hasil:** metrik, temuan, atau log tanpa interpretasi.
+5. **Pembahasan dan keterbatasan:** makna temuan, ancaman validitas, dampak ketiadaan backend.
+6. **Kesimpulan dan ketersediaan artefak:** jawaban atas pertanyaan penelitian serta tautan permanen.
+
+### 6.2 Pernyataan kontribusi yang jujur
+
+Pola: “Kerangka rendering, tabel, cetak, dan CSV berasal dari DonatJS Kit. Penelitian ini menambahkan \[X\], mengubah \[Y\], dan mengevaluasi \[Z\].”
+
+### 6.3 Ancaman validitas
+
+| Jenis | Contoh pada studi berbasis template | Mitigasi |
+| --- | --- | --- |
+| Internal | Efek belajar antar-kondisi | Pengacakan urutan |
+| Konstruk | “Efisien” hanya diukur dari ukuran berkas | Beberapa metrik dengan definisi jelas |
+| Eksternal | Satu kantor, satu perangkat | Batasi generalisasi; replikasi |
+| Reliabilitas | Kit berubah setelah uji | Arsip salinan dan checksum |
+
+### 6.4 Isi paket replikasi
+
+- Tiga berkas template dan salinan kit yang diuji, dengan checksum.
+- Data fiktif atau data teranonimkan.
+- Protokol tugas, instrumen, dan skrip analisis.
+- Versi peramban, spesifikasi perangkat, dan tanggal uji.
+- README, lisensi, CITATION.cff, dan CHANGELOG riset.
+
+Uji paket itu di komputer lain sebelum mengirim naskah. Template berbayar atau berlisensi terbatas tidak boleh diunggah ke arsip publik tanpa izin; nyatakan cara penguji memperoleh akses.
+
+## Bab 7. Pemetaan Sebelas Kelompok Katalog ke Topik Riset
+
+Pengelompokan berikut **disusun penulis untuk keperluan buku ini** berdasarkan urutan katalog. Nama kelompok bukan kategori resmi di app.donat.id. Daftar lengkap ada di Lampiran C.
+
+| No | Kelompok (jumlah) | Contoh pertanyaan riset | Fokus evaluasi | Batas yang wajib dinyatakan |
+| --- | --- | --- | --- | --- |
+| 1 | Operasional harian dan jasa (9) | Apakah alur status mengurangi tiket terlewat? | Waktu layanan, kesalahan status | Satu perangkat |
+| 2 | Niaga dan perdagangan (12) | Seberapa akurat rekap penjualan dibanding catatan manual? | Rekonsiliasi CSV | Tanpa pembayaran online; stok tidak otomatis berkurang |
+| 3 | Keuangan (9) | Apakah jurnal berpasangan membantu menemukan selisih? | Akurasi pencatatan | Bukan sistem akuntansi atau pajak resmi |
+| 4 | Pemesanan, jadwal, dan perjalanan (12) | Bagaimana pengguna mendeteksi bentrok jadwal? | Konflik slot, kejelasan status | Deteksi bentrok otomatis harus diuji dulu, jangan diasumsikan |
+| 5 | Pendidikan dan riset (14) | Apakah aplikasi terpakai pada perangkat berspesifikasi rendah? | Aksesibilitas, alur verifikasi | Login/SSO demo tidak memadai untuk ujian berisiko tinggi |
+| 6 | Pemerintahan dan administrasi (11) | Apakah status permohonan lebih mudah ditelusuri? | Keterlacakan berkas | Tanpa integrasi lintas instansi |
+| 7 | Kesehatan, SDM, dan sosial (19) | Bagaimana petugas memahami batas privasi? | Privasi, risiko regulasi | Data fiktif saja tanpa lapisan keamanan |
+| 8 | Aset, industri, dan lingkungan (11) | Apakah jadwal pemeliharaan lebih sering dipatuhi? | Kelengkapan catatan | Tanpa sensor, GPS, atau peta |
+| 9 | Komunikasi, konten, dan media (10) | Apakah alur draf-review-terbit dipahami tim kecil? | Kejelasan peran | Hak akses hanya di peramban; tanpa SSR/SEO |
+| 10 | Pribadi, acara, dan utilitas (12) | Faktor apa yang memengaruhi pemakaian berulang? | Retensi, kemudahan | Polling tanpa jaminan anonimitas kriptografis |
+| 11 | Teknologi dan pemantauan (8) | Seberapa layak pencatat manual sebagai prototipe dasbor? | Kelengkapan informasi | Tanpa pengumpulan data otomatis |
+
+## Bab 8. Contoh Lengkap: Rancangan Penelitian Aplikasi Antrian
+
+Bab ini adalah **contoh rancangan**, bukan laporan penelitian yang sudah dilaksanakan. Tidak ada data hasil. Kantor, angka target, dan skenario bersifat ilustratif.
+
+### 8.1 Judul dan pertanyaan
+
+**Judul:** Adaptasi Alur Antrean Berbasis Template DonatJS dan Evaluasi Kebergunaannya pada Petugas Loket Tunggal.
+
+- **RQ1.** Apakah waktu penyusunan rekap harian dengan aplikasi adaptasi berbeda dari pencatatan kertas?
+- **RQ2.** Apakah jumlah kesalahan rekap berbeda antara kedua cara?
+- **RQ3.** Bagaimana persepsi kebergunaan petugas menurut SUS?
+
+**H1:** terdapat perbedaan waktu rekap antara dua kondisi. **H2:** terdapat perbedaan jumlah kesalahan rekap. RQ3 bersifat deskriptif.
+
+### 8.2 Desain
+
+Desain within-subject dengan dua kondisi: kertas (K) dan aplikasi (A). Separuh partisipan memulai dari K, separuh dari A. Dua set data tiket yang setara dipakai bergantian agar partisipan tidak menghafal jawaban. Jumlah partisipan ditetapkan lewat analisis daya berdasarkan ukuran efek dari studi pendahuluan.
+
+Kriteria inklusi: orang dewasa yang pernah atau akan bertugas di loket. Kriteria eksklusi: ikut merancang adaptasi, atau sedang dinilai oleh peneliti.
+
+### 8.3 Konfigurasi artefak
+
+| Komponen | Status | Keterangan | Bukti |
+| --- | --- | --- | --- |
+| index.html | Unchanged | Kerangka halaman | \[checksum\] |
+| config.js | Configured | Organisasi, layanan, status | \[commit\] |
+| antrian.data.js | Replaced | Data fiktif sesuai skenario | \[commit\] |
+| Kit DonatJS | Unchanged | Salinan lokal terkunci | \[checksum\] |
+
+Status di atas adalah rencana. Setelah adaptasi, cocokkan dengan perbedaan berkas yang sebenarnya.
+
+### 8.4 Tugas uji
+
+1. Daftarkan tiket baru untuk layanan tertentu.
+2. Panggil tiket berikutnya.
+3. Selesaikan tiket yang sedang dipanggil.
+4. Temukan tiket tertentu lewat pencarian.
+5. Susun rekap jumlah tiket per layanan.
+6. Ekspor data ke CSV.
+
+Tugas 1–5 dibandingkan pada kedua kondisi. Tugas 6 hanya diuji pada kondisi aplikasi.
+
+### 8.5 Uji integritas CSV
+
+| Kode | Masukan | Harapan |
+| --- | --- | --- |
+| C1 | Nama berisi koma | Tetap satu kolom setelah impor |
+| C2 | Teks berisi tanda kutip ganda | Karakter utuh |
+| C3 | Teks dua baris | Tetap satu rekaman |
+| C4 | Huruf beraksen dan aksara non-Latin | Tidak rusak |
+| C5 | Nomor berawalan nol | Nol tidak hilang di aplikasi; perilaku lembar kerja dicatat |
+| C6 | Teks berawalan = | Tidak dieksekusi sebagai formula |
+| C7 | Berkas dengan kolom kurang | Ada penolakan atau peringatan yang jelas |
+
+### 8.6 Prosedur
+
+Persetujuan, penjelasan singkat, latihan dengan durasi sama pada kedua kondisi, sesi pertama, jeda, sesi kedua, pengisian SUS, lalu wawancara singkat.
+
+### 8.7 Rencana analisis dan format hasil
+
+Waktu dan jumlah kesalahan dianalisis dengan uji berpasangan sesuai sebaran selisih. SUS dilaporkan sebagai median, rerata, dan simpangan baku.
+
+| Metrik | Kertas | Aplikasi | Selisih (IK 95%) | Ukuran efek |
+| --- | --- | --- | --- | --- |
+| Waktu rekap (detik) | \[hasil\] | \[hasil\] | \[hasil\] | \[hasil\] |
+| Kesalahan rekap | \[hasil\] | \[hasil\] | \[hasil\] | \[hasil\] |
+| Skor SUS | tidak diukur | \[hasil\] | — | — |
+
+### 8.8 Keterbatasan yang sudah dapat diduga
+
+Studi hanya mencakup satu petugas per perangkat, tidak menguji sinkronisasi layar antrean antarperangkat, berlangsung dalam situasi simulasi, dan menilai penggunaan jangka pendek. Keterlibatan pencipta artefak sebagai penulis tetap menjadi sumber bias yang harus diungkapkan.
+
+## Lampiran A. CITATION.cff, Matriks Modifikasi, dan CHANGELOG Riset
+
+### A.1 Kerangka CITATION.cff
+
+```yaml
+cff-version: 1.2.0
+message: "Jika menggunakan artefak ini, mohon sitasi sebagai berikut."
+title: "[Judul artefak studi]"
+type: software
+version: "[x.y.z]"
+date-released: "[YYYY-MM-DD]"
+authors:
+  - family-names: "[Nama belakang]"
+    given-names: "[Nama depan]"
+    orcid: "https://orcid.org/[ORCID]"
+license: "[pengenal SPDX; hapus baris ini bila lisensi khusus]"
+doi: "[DOI versi]"
+repository-code: "[URL]"
+references:
+  - type: software
+    title: "DonatJS Kit"
+    version: "[versi yang diuji]"
+    authors:
+      - family-names: "Sismadi"
+        given-names: "Wawan"
+```
+
+Ganti semua isian dalam kurung siku sebelum dipakai, lalu validasi berkasnya.
+
+### A.2 Matriks modifikasi
+
+| Komponen | Status (Unchanged / Configured / Extended / Replaced) | Alasan | Bukti (commit, tag, uji) |
+| --- | --- | --- | --- |
+| index.html |  |  |  |
+| config.js |  |  |  |
+| Skema data |  |  |  |
+| Modul cetak |  |  |  |
+| Modul CSV |  |  |  |
+| Kit |  |  |  |
+
+### A.3 CHANGELOG riset
+
+```text
+[versi] - [tanggal]
+Ditambahkan : ...
+Diubah      : ...
+Dihapus     : ...
+Dampak pada data studi : tidak ada / ulangi pengujian
+```
+
+## Lampiran B. Daftar Periksa Pra-Submit
+
+**Artefak**
+
+- ☐ Versi template dan kit terkunci (tag, rilis, atau DOI) dan sama dengan yang disitasi.
+- ☐ Salinan kit dan checksum tersedia.
+- ☐ Matriks modifikasi cocok dengan perbedaan berkas sebenarnya.
+
+**Klaim**
+
+- ☐ Judul selaras dengan porsi modifikasi dan kedalaman uji.
+- ☐ Tidak ada klaim aman, offline, terintegrasi, atau patuh regulasi tanpa bukti.
+- ☐ Batas tanpa backend tertulis di metode dan keterbatasan.
+
+**Etika**
+
+- ☐ Peran pembimbing, pencipta artefak, dan mahasiswa tercatat.
+- ☐ Kepentingan komersial diungkapkan.
+- ☐ Persetujuan responden dan perlindungan data beres.
+- ☐ Penggunaan AI diungkapkan sesuai kebijakan.
+
+**Metadata**
+
+- ☐ ORCID, arsip, dan naskah saling merujuk tanpa konflik versi.
+- ☐ Semua rujukan sudah dibuka dan dicocokkan dengan sumber asli.
+
+## Lampiran C. Katalog 127 Template
+
+Nama sesuai laman app.donat.id (diakses 27 Desember 2026), dengan sedikit penyingkatan. Pengelompokan oleh penulis. Kata “Pencatat” menandakan aplikasi hanya mencatat, tanpa otomasi atau integrasi.
+
+**1. Operasional harian dan jasa (1–9).** Kasir Toko; Antrian; Parkir; Perpustakaan; Laundry; Booking Lapangan Olahraga; Arisan dan Tabungan Kelompok; Helpdesk dan Ticketing; Bengkel dan Servis Kendaraan.
+
+**2. Niaga dan perdagangan (10–21).** E-commerce; Food Delivery; Lelang Online; Logistik dan Pengiriman; Loyalty, Poin dan Kupon; Manajemen Franchise; Manajemen Gudang (WMS); Marketplace; Print on Demand; Real Estate dan Listing Properti; Affiliate dan Referral; Donasi dan Crowdfunding.
+
+**3. Keuangan (22–30).** Investasi (Pencatatan Portofolio); Invoice dan Billing; Keuangan dan Akuntansi; Koperasi dan Simpan Pinjam; Langganan Digital; Pajak Online (Pencatat); Zakat, Infaq dan Wakaf; e-Budgeting; e-Faktur dan Pelaporan Pajak (Pencatat).
+
+**4. Pemesanan, jadwal, dan perjalanan (31–42).** Booking Klinik dan Janji Medis; Kalender dan Penjadwalan; Layanan Rumah Tangga On-Demand; Manajemen Event; Manajemen Gedung dan Fasilitas; Rental Kendaraan; Reservasi Hotel; Reservasi Restoran; Salon dan Spa Booking; Tiket; Transportasi Publik; Wisata, Tour dan Travel Booking.
+
+**5. Pendidikan dan riset (43–56).** CBT dan Ujian Online; Language Learning dan Flashcards; Manajemen Beasiswa; Manajemen Sekolah; Marketplace Tutor dan Les Privat; Peer Review dan Manajemen Konferensi; Penelitian dan PkM; Penerimaan Mahasiswa Baru; Pengecekan Plagiarisme; Penitipan Anak; Pesantren dan TPQ; Portal Alumni; Repository Institusi dan Jurnal; Research Data Management.
+
+**6. Pemerintahan dan administrasi (57–67).** CRM; E-Government dan SPBE; Manajemen Dokumen dan Arsip; Manajemen Kebencanaan; Manajemen Legal dan Kasus; Manajemen Proyek; Vendor dan Procurement; Pengaduan Masyarakat; Perizinan Online; Persuratan dan Naskah Dinas; e-Procurement dan LPSE (Pencatat).
+
+**7. Kesehatan, SDM, dan sosial (68–86).** Asuransi Online; Donor Darah; HRM dan Payroll; Kepegawaian ASN dan e-Kinerja; Kependudukan; Klinik Hewan; Konseling Online; LIMS; Laboratorium dan Radiologi; Manajemen Apotek; Manajemen Bansos; Manajemen Komunitas; Masjid dan Rumah Ibadah; Organisasi dan Keanggotaan; Panti dan Yayasan; Manajemen Relawan; Uji Klinis (Pencatat); Portal Desa dan Smart Village; Rekam Medis Elektronik (Pencatat).
+
+**8. Aset, industri, dan lingkungan (87–97).** Fleet Management; Kehutanan dan Lingkungan; Kontraktor dan RAB; Manajemen Aset; Manajemen Energi; Manajemen Industri (MES); Kos dan Sewa Properti; Manajemen Perikanan; Sampah dan Lingkungan; Peternakan dan Pertanian; Tambang dan Energi.
+
+**9. Komunikasi, konten, dan media (98–107).** Alat Kolaborasi Tim; Blog dan Publishing; CMS; Email Marketing dan Newsletter; Forum Diskusi; Job Portal dan Rekrutmen; Review dan Rating; Social Media Scheduler; Website Builder; Wiki dan Knowledge Base.
+
+**10. Pribadi, acara, dan utilitas (108–119).** Manajemen Hobi dan Koleksi; Manajemen Pemilu; Polling dan E-Voting Organisasi; Survey dan Form Builder; Wedding dan Event Planner; BI dan Dashboard; Fitness Tracker; Konverter File (Pencatat); Note-taking; Resep dan Meal Planner; To-Do Pribadi; Travel Planner.
+
+**11. Teknologi dan pemantauan (120–127).** API Gateway dan Developer Portal (Dokumentasi); Chatbot Builder; Cloud Storage (Katalog); DevOps Dashboard (Pencatat); IoT Dashboard dan Smart Home (Pencatat); Monitoring dan Analytics (Pencatat); Smart City Dashboard; Status Page dan Incident Management.
+
+## Glosarium
+
+| Istilah | Arti dalam buku ini |
+| --- | --- |
+| Artefak | Hasil rancangan yang dapat diperiksa: kode, konfigurasi, model, data |
+| Template | Artefak awal siap adaptasi |
+| Kit | CSS dan JavaScript bersama yang dipakai semua template |
+| localStorage | Penyimpanan data di peramban per asal (origin) |
+| DOI | Pengenal persisten objek digital |
+| Checksum | Sidik berkas untuk memastikan isi tidak berubah |
+| CRediT | Taksonomi peran kontributor |
+| SUS | System Usability Scale |
+
+## Daftar Pustaka
+
+Bangor, A., Kortum, P. T., & Miller, J. T. (2008). An empirical evaluation of the System Usability Scale. *International Journal of Human-Computer Interaction, 24*(6), 574–594.
+
+Brooke, J. (1996). SUS: A “quick and dirty” usability scale. Dalam P. W. Jordan dkk. (Ed.), *Usability evaluation in industry*. Taylor & Francis.
+
+Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly, 28*(1), 75–105.
+
+Jones, M., Bradley, J., & Sakimura, N. (2015). *JSON Web Token (JWT)* (RFC 7519). IETF.
+
+Krueger, C. W. (1992). Software reuse. *ACM Computing Surveys, 24*(2), 131–183.
+
+Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems, 24*(3), 45–77. https://doi.org/10.2753/MIS0742-1222240302
+
+Republik Indonesia. (2021). *Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 39 Tahun 2021 tentang Integritas Akademik dalam Menghasilkan Karya Ilmiah*.
+
+Republik Indonesia. (2022). *Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi*.
+
+Runeson, P., & Höst, M. (2009). Guidelines for conducting and reporting case study research in software engineering. *Empirical Software Engineering, 14*(2), 131–164.
+
+Sakimura, N., Bradley, J., & Agarwal, N. (2015). *Proof Key for Code Exchange by OAuth Public Clients* (RFC 7636). IETF.
+
+Sakimura, N., Bradley, J., Jones, M., de Medeiros, B., & Mortimore, C. (2014). *OpenID Connect Core 1.0*. OpenID Foundation.
+
+Sismadi, W. (2026). *Template aplikasi web DonatJS*. https://app.donat.id (diakses 27 Desember 2026).
+
+Smith, A. M., Katz, D. S., Niemeyer, K. E., & FORCE11 Software Citation Working Group. (2016). Software citation principles. *PeerJ Computer Science, 2*, e86. https://doi.org/10.7717/peerj-cs.86
+
+## Tentang Penulis
+
+Wawan Sismadi, S.Kom., M.Kom. (NIDN 0316087708) adalah dosen Informatika Universitas IPWIJA, mahasiswa doktoral Informatika Universitas Ahmad Dahlan, asesor kompetensi BNSP, dan pemilik PT Sismadi Langit Solusi. Ia aktif dalam pengembangan web sejak 2006 dan merupakan pencipta DonatJS.
+
+## Sinopsis
+
+Bagaimana menulis karya ilmiah yang jujur ketika aplikasinya dibangun dari template? Buku ini memandu mahasiswa dan dosen menggunakan 127 template DonatJS sebagai artefak awal penelitian: merumuskan masalah sesuai jenjang, memisahkan bagian bawaan dari kontribusi baru, memilih metode evaluasi, menyitasi perangkat lunak, dan menyusun paket replikasi. Disertai contoh rancangan penelitian, daftar periksa pra-submit, serta pembahasan terbuka tentang batas aplikasi tanpa server dan konflik kepentingan.
