@@ -39,5 +39,5 @@ Ekspor naskah ke PDF, hitung halaman, review, lalu perdalam bab yang tipis.
 
 - Tambahan Bab 2 (2.6-2.8), Bab 3 (3.6-3.8), Bab 5 (5.6-5.9), dan Lampiran D sudah digabung ke naskah utama.
 - Belum digabung: tambahan glosarium dan daftar pustaka (DOI perlu diverifikasi dulu).
-- Bab-4-6-7-tambahan.md jangan digabung: isinya draf lama, naskah utama sudah diperdalam.
-- gabung.py jangan dijalankan lagi pada naskah ini.
+- Bab-4-6-7-tambahan.md belum digabung. Subbabnya bentrok nomor, tetapi ada isi yang belum ada di naskah (kalimat berlebihan vs sesuai bukti, matriks klaim dan bukti, empat pertanyaan memilih topik).
+- Bab-2-3-5-tambahan.md, Lampiran-D-instrumen.md, dan gabung.py dihapus setelah penggabungan (masih ada di riwayat Git).
