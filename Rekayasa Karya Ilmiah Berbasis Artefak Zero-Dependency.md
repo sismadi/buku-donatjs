@@ -53,7 +53,7 @@ Wawan Sismadi
 
 ## Pernyataan Pengungkapan
 
-**Konflik kepentingan.** Penulis adalah pencipta DonatJS, pemilik PT Sismadi Langit Solusi yang memegang merek DonatJS, dan menawarkan template yang dibahas secara komersial. Buku ini bukan evaluasi independen.
+**Konflik kepentingan.** Penulis adalah pencipta DonatJS, pemilik PT Sismadi Langit Solusi yang memegang merek DonatJS, dan menawarkan jasa pemasangan serta dukungan berbayar untuk template yang dibahas. Template dan DonatJS Kit sendiri gratis di bawah lisensi MIT. Buku ini bukan evaluasi independen.
 
 **Kekayaan intelektual.** Merek DonatJS terdaftar (IDM001514641). Sistem rendering antarmuka web berbasis dokumen data terstruktur masih berstatus **permohonan** paten sederhana (S00202603129) dan belum boleh disebut telah diberi paten. Hak cipta DonatJS Kit tercatat dengan nomor EC002026252456.
 
@@ -89,7 +89,7 @@ Katalog di app.donat.id memuat 127 aplikasi dalam sebelas bidang, mulai dari kas
 
 ### 1.2 Tiga berkas per aplikasi
 
-Satu aplikasi terdiri atas tiga berkas utama berukuran total sekitar 10–14 KB, ditambah sw.js satu baris untuk kemampuan PWA:
+Satu aplikasi terdiri atas tiga berkas utama berukuran total sekitar 14–17 KB, ditambah sw.js satu baris untuk kemampuan PWA:
 
 | Berkas | Fungsi | Contoh pada aplikasi Antrian |
 | --- | --- | --- |
@@ -233,7 +233,7 @@ Ketika pembimbing sekaligus pencipta artefak mengevaluasinya bersama mahasiswa, 
 - Laporkan hasil negatif.
 - Cantumkan pernyataan Competing Interests dan peran CRediT.
 
-Contoh pernyataan: “Penulis kedua adalah pencipta DonatJS dan pemilik perusahaan yang menawarkannya secara komersial. Ia tidak terlibat dalam rekrutmen responden maupun penilaian tugas.” Cantumkan hanya jika kalimat tersebut benar.
+Contoh pernyataan: “Penulis kedua adalah pencipta DonatJS dan pemilik perusahaan yang menawarkan jasa berbayar terkait artefak tersebut. Ia tidak terlibat dalam rekrutmen responden maupun penilaian tugas.” Cantumkan hanya jika kalimat tersebut benar.
 
 ### 2.4 Persetujuan responden dan data pribadi
 
@@ -314,6 +314,44 @@ Batasan yang baik menyebut template dan versi, konteks pengguna, perangkat, hal 
 - Menulis “offline” tanpa menyebut syarat pemuatan pertama dan hasil uji pada perangkat studi.
 - Menulis “model baru” untuk perubahan label dan warna.
 
+### 4.4 Matriks keselarasan
+
+Sebelum menulis Bab 1 naskah, susun satu tabel yang menghubungkan masalah sampai klaim. Baris yang kosong menandakan pertanyaan yang tidak akan terjawab atau pengukuran yang tidak diperlukan.
+
+| Pertanyaan penelitian | Data yang dikumpulkan | Metrik | Analisis | Klaim terjauh yang boleh ditulis |
+| --- | --- | --- | --- | --- |
+| Apakah waktu rekap berbeda? | Waktu tiap tugas pada dua kondisi | Time-on-task (detik) | Uji berpasangan sesuai sebaran | Berbeda atau tidak pada tugas, perangkat, dan peserta yang diuji |
+| Apakah kesalahan rekap berbeda? | Rekap peserta dan kunci jawaban | Error rate | Uji berpasangan sesuai sebaran | Berbeda atau tidak pada set data uji |
+| Bagaimana persepsi petugas? | Kuesioner SUS dan wawancara | Skor SUS, tema wawancara | Deskriptif | Persepsi peserta studi, bukan seluruh petugas |
+
+Kolom terakhir diisi **sebelum** data dikumpulkan agar kesimpulan tidak melebar setelah hasil terlihat.
+
+### 4.5 Contoh perumusan per jenjang
+
+Satu konteks yang sama, antrean layanan, dapat diangkat pada tiga kedalaman. Contoh berikut bersifat ilustratif.
+
+| Unsur | S1 | S2 | S3 |
+| --- | --- | --- | --- |
+| Pertanyaan | Apakah petugas dapat menyelesaikan tugas antrean dengan template yang diadaptasi, dan bagaimana kebergunaannya? | Seberapa berbeda kinerja dan faktor penerimaan antara aplikasi berbasis konfigurasi dan baseline setara? | Dalam kondisi apa deskripsi data terstruktur cukup untuk membentuk antarmuka yang benar, dan kapan gagal? |
+| Kontribusi | Adaptasi domain dan bukti kebergunaan | Bukti perbandingan yang terkendali | Model atau mekanisme beserta batas berlakunya |
+| Peran template | Artefak yang diadaptasi | Salah satu perlakuan yang dibandingkan | Kasus uji untuk model |
+| Bukti minimal | Uji tugas, SUS, matriks modifikasi | Baseline setara fungsi, sampel beralasan, instrumen tervalidasi | Argumentasi teoretis, uji lintas domain, contoh yang membantah |
+| Kesalahan umum | Hanya menampilkan tangkapan layar | Baseline lebih miskin fitur | Menyebut kerangka yang sudah ada sebagai model baru |
+
+Pada jenjang S3, mekanisme rendering DonatJS Kit adalah karya yang sudah ada. Kebaruan harus terletak pada hal yang belum dijawab oleh kit dan literatur terdahulu.
+
+### 4.6 Menyatakan ruang lingkup dan asumsi
+
+Pisahkan tiga hal yang sering tercampur:
+
+- **Batasan** adalah pilihan peneliti, misalnya hanya satu loket.
+- **Keterbatasan** adalah hal yang membatasi kekuatan temuan, misalnya uji di ruang simulasi.
+- **Asumsi** adalah hal yang dianggap benar tanpa diuji, misalnya peserta sudah terbiasa memakai peramban.
+
+### 4.7 Latihan
+
+Pilih satu template. Tulis gejala, masalah praktis, kesenjangan pengetahuan, dan pertanyaan penelitian dalam satu kalimat masing-masing. Lengkapi matriks keselarasan, lalu minta rekan menunjuk satu klaim di kolom terakhir yang melebihi datanya.
+
 ## Bab 5. Metodologi Evaluasi
 
 Agar naskah tidak terbaca sebagai brosur fitur, pilih jalur evaluasi yang menjawab pertanyaan penelitian.
@@ -351,7 +389,7 @@ Ukuran sampel harus diberi alasan: analisis daya (power analysis) untuk uji hipo
 
 Bandingkan dengan baseline yang **setara fungsinya**. Ukur ukuran transfer (termasuk kit, bukan hanya tiga berkas), waktu muat pertama dan kunjungan ulang, pemakaian memori, serta perilaku saat jaringan terputus. Kunci perangkat, peramban, dan kondisi jaringan. Ulangi pengukuran dan laporkan median serta sebarannya.
 
-Ukuran 10–14 KB per aplikasi tidak boleh dibandingkan langsung dengan ukuran total aplikasi lain yang sudah memuat kerangkanya.
+Ukuran 14–17 KB per aplikasi tidak boleh dibandingkan langsung dengan ukuran total aplikasi lain yang sudah memuat kerangkanya.
 
 ### 5.4 Kajian keamanan terukur
 
@@ -404,7 +442,72 @@ Pola: “Kerangka rendering, tabel, cetak, dan CSV berasal dari DonatJS Kit. Pen
 - Versi peramban, spesifikasi perangkat, dan tanggal uji.
 - README, lisensi, CITATION.cff, dan CHANGELOG riset.
 
-Uji paket itu di komputer lain sebelum mengirim naskah. Template berbayar atau berlisensi terbatas tidak boleh diunggah ke arsip publik tanpa izin; nyatakan cara penguji memperoleh akses.
+Uji paket itu di komputer lain sebelum mengirim naskah. Template DonatJS dan kitnya berlisensi MIT, sehingga salinannya boleh diarsipkan asalkan pemberitahuan hak cipta dan lisensi disertakan. Untuk komponen atau data lain yang berlisensi terbatas, jangan unggah tanpa izin; nyatakan cara penguji memperoleh akses.
+
+### 6.5 Menulis subbab artefak
+
+Subbab artefak pada bagian metode sebaiknya menjawab lima pertanyaan secara berurutan: artefak apa, versi mana, apa yang diubah, di lingkungan apa diuji, dan di mana dapat diperoleh. Kerangka paragrafnya:
+
+> Penelitian memakai template \[nama\] dari repositori sismadi/donatjs-app pada commit \[hash\] dan DonatJS Kit pada commit \[hash\]. Peneliti mengubah \[daftar berkas\] sebagaimana dirinci pada matriks modifikasi. Pengujian dilakukan pada \[perangkat, sistem operasi, peramban, versi\] tanggal \[rentang\]. Salinan artefak yang diuji tersedia di \[arsip\].
+
+Catat commit kit dan commit template secara terpisah, karena keduanya berada di repositori berbeda dan berubah sendiri-sendiri.
+
+### 6.6 Contoh matriks modifikasi
+
+Contoh ilustratif untuk adaptasi template Antrian:
+
+| Komponen | Status | Alasan | Bukti |
+| --- | --- | --- | --- |
+| index.html | Configured | Judul halaman; alamat kit diarahkan ke salinan lokal | \[commit\] |
+| sw.js | Configured | Alamat kit lokal lewat self.donatKit | \[commit\] |
+| config.js | Configured | Layanan, loket, status, laporan | \[commit, uji T1–T6\] |
+| antrian.data.js | Replaced | Data fiktif sesuai skenario | \[commit\] |
+| Kit | Unchanged | Tidak ada perubahan | \[checksum\] |
+
+Bila sebuah kebutuhan memaksa perubahan pada kit, status kit menjadi **Extended** dan perubahan itu dijelaskan sebagai kode buatan peneliti, lengkap dengan ujinya.
+
+### 6.7 Struktur paket replikasi
+
+```text
+paket-replikasi/
+  README.md          cara menjalankan dan mengulang uji
+  LICENSE
+  CITATION.cff
+  CHANGELOG.md
+  app/               template yang diuji
+  kit/               salinan kit yang diuji
+  data/              data fiktif atau teranonimkan
+  protokol/          tugas, instrumen, lembar persetujuan (kosong)
+  analisis/          skrip dan keluaran
+  SHA256SUMS         sidik semua berkas
+```
+
+Pada sistem Linux, daftar checksum dibuat dan diperiksa dari dalam folder paket:
+
+```bash
+find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS
+sha256sum -c SHA256SUMS
+```
+
+Checksum membuktikan bahwa berkas tidak berubah sejak daftar dibuat. Ia tidak membuktikan bahwa berkas itu yang dipakai saat eksperimen, sehingga buat daftarnya **sebelum** pengumpulan data.
+
+### 6.8 Menjalankan salinan lokal
+
+1. Salin template ke `app/` dan kit ke `kit/`.
+2. Di `app/index.html`, ganti semua `https://kit.donat.id/` dengan alamat server lokal kit.
+3. Bila PWA diuji, atur self.donatKit di sw.js dan arahkan importScripts ke salinan yang sama.
+4. Sajikan `app/` dan `kit/` lewat server statis. Untuk uji PWA, server kit harus mengirim header CORS.
+5. Periksa di panel jaringan peramban bahwa tidak ada berkas yang masih diambil dari kit.donat.id.
+
+Langkah terakhir penting: satu alamat yang terlewat membuat hasil replikasi bergantung pada kit yang dapat berubah.
+
+### 6.9 Melaporkan penyimpangan
+
+Catat setiap perbedaan antara rencana dan pelaksanaan, misalnya peserta yang gugur, tugas yang diperbaiki setelah studi pendahuluan, atau pembaruan peramban di tengah pengumpulan data. Laporkan beserta dampaknya. Penyimpangan yang dilaporkan lebih dapat dipercaya daripada pelaksanaan yang tampak sempurna tanpa catatan.
+
+### 6.10 Latihan
+
+Susun paket replikasi untuk satu template yang belum diubah. Minta rekan menjalankannya di komputer lain hanya dengan README. Setiap pertanyaan yang ia ajukan menunjukkan isi README yang kurang.
 
 ## Bab 7. Pemetaan Sebelas Kelompok Katalog ke Topik Riset
 
@@ -423,6 +526,117 @@ Pengelompokan berikut **disusun penulis untuk keperluan buku ini** berdasarkan u
 | 9 | Komunikasi, konten, dan media (10) | Apakah alur draf-review-terbit dipahami tim kecil? | Kejelasan peran | Hak akses hanya di peramban; tanpa SSR/SEO |
 | 10 | Pribadi, acara, dan utilitas (12) | Faktor apa yang memengaruhi pemakaian berulang? | Retensi, kemudahan | Polling tanpa jaminan anonimitas kriptografis |
 | 11 | Teknologi dan pemantauan (8) | Seberapa layak pencatat manual sebagai prototipe dasbor? | Kelengkapan informasi | Tanpa pengumpulan data otomatis |
+
+Subbab berikut memberi satu contoh per kelompok. Nama tabel dan alur status dibaca dari repositori donatjs-app (commit c335a80, 26 Desember 2026). Gagasan penelitiannya adalah usulan penulis dan belum diuji. Gagasan S1 dan S2 dapat diperdalam atau disempitkan sesuai ketentuan program studi.
+
+### 7.1 Operasional harian dan jasa
+
+**Contoh template:** Antrian. **Tabel:** layanan, loket, tiket. **Alur status:** Menunggu → Dipanggil → Selesai.
+
+- **Arah S1:** Adaptasi alur satu loket dan uji tugas.
+- **Arah S2:** Perbandingan dengan pencatatan kertas pada tugas rekap.
+- **Ukuran:** Waktu rekap, kesalahan status, tiket terlewat.
+- **Perhatikan:** Template lain: Kasir (penjualan: Draft → Dibayar → Selesai) dan Helpdesk (tiket: Baru → Diproses → Selesai). Layar antrean di perangkat lain tidak tersinkron.
+
+### 7.2 Niaga dan perdagangan
+
+**Contoh template:** Marketplace. **Tabel:** pembeli, produk, penjual, pesanan, pesanan_item. **Alur status:** Baru → Dibayar → Dikirim → Selesai.
+
+- **Arah S1:** Adaptasi pencatatan pesanan satu usaha.
+- **Arah S2:** Akurasi rekap dibanding cara yang berjalan.
+- **Ukuran:** Selisih total, waktu rekap, integritas CSV.
+- **Perhatikan:** Status Dibayar diisi pengguna, bukan hasil konfirmasi pembayaran. Pada WMS (mutasi: Draft → Disetujui → Selesai), stok tidak berubah otomatis.
+
+### 7.3 Keuangan
+
+**Contoh template:** Keuangan dan Akuntansi. **Tabel:** akun, jurnal, jurnal_item. **Alur status:** Draft → Posting.
+
+- **Arah S1:** Pencatatan jurnal dengan data fiktif.
+- **Arah S2:** Kemampuan pengguna menemukan selisih debit dan kredit.
+- **Ukuran:** Selisih terdeteksi, kesalahan entri, waktu koreksi.
+- **Perhatikan:** Template menghitung Selisih, tetapi peneliti harus menguji apakah jurnal tidak seimbang masih dapat diposting.
+
+### 7.4 Pemesanan, jadwal, dan perjalanan
+
+**Contoh template:** Reservasi Hotel. **Tabel:** kamar, tamu, reservasi. **Alur status:** Dipesan → Checkin → Checkout → Batal.
+
+- **Arah S1:** Alur pemesanan satu penginapan kecil.
+- **Arah S2:** Perancangan dan uji aturan pencegahan bentrok.
+- **Ukuran:** Bentrok lolos, waktu pencarian slot, kesalahan status.
+- **Perhatikan:** Kit tidak memuat pemeriksaan bentrok jadwal; bila dibuat, itu kontribusi peneliti. Lihat 7.12 tentang status Batal.
+
+### 7.5 Pendidikan dan riset
+
+**Contoh template:** CBT dan Ujian Online. **Tabel:** ujian, peserta, hasil. **Alur status:** Terdaftar → Dinilai.
+
+- **Arah S1:** Administrasi ujian latihan.
+- **Arah S2:** Kegunaan pada perangkat berspesifikasi rendah.
+- **Ukuran:** Tugas selesai, waktu muat, hambatan aksesibilitas.
+- **Perhatikan:** Template ini mencatat hasil. Untuk ujian resmi diperlukan server, identitas yang sah, dan pengamanan soal.
+
+### 7.6 Pemerintahan dan administrasi
+
+**Contoh template:** Perizinan Online. **Tabel:** jenis, permohonan, tindak_permohonan. **Alur status:** Diajukan → Verifikasi → Terbit.
+
+- **Arah S1:** Penelusuran status permohonan di satu meja layanan.
+- **Arah S2:** Perbandingan keterlacakan dengan buku agenda.
+- **Ukuran:** Waktu menemukan berkas, status keliru, tindak lanjut hilang.
+- **Perhatikan:** Pemohon tidak dapat memantau dari perangkatnya sendiri karena data tidak tersinkron.
+
+### 7.7 Kesehatan, SDM, dan sosial
+
+**Contoh template:** Rekam Medis (Pencatat). **Tabel:** poli, pasien, kunjungan, tindakan. **Alur status:** Dicatat → Dibayar.
+
+- **Arah S1:** Uji alur pencatatan dengan pasien fiktif.
+- **Arah S2:** Kajian pemahaman privasi dan rancangan kontrol akses.
+- **Ukuran:** Kesalahan entri, temuan model ancaman.
+- **Perhatikan:** Jangan memakai data pasien nyata. Data kesehatan memerlukan persetujuan etik dan pengamanan di server.
+
+### 7.8 Aset, industri, dan lingkungan
+
+**Contoh template:** Manajemen Aset. **Tabel:** kategori, aset, pemeliharaan. **Alur status:** Direncanakan → Berjalan → Selesai.
+
+- **Arah S1:** Pencatatan pemeliharaan satu unit kerja.
+- **Arah S2:** Pengaruh pencatatan terhadap kepatuhan jadwal.
+- **Ukuran:** Kelengkapan catatan, pemeliharaan terlambat.
+- **Perhatikan:** Perubahan kepatuhan perlu pengamatan jangka panjang dan data sebelum penerapan.
+
+### 7.9 Komunikasi, konten, dan media
+
+**Contoh template:** CMS. **Tabel:** seksi, artikel, halaman, revisi. **Alur status:** Draf → Review → Terbit.
+
+- **Arah S1:** Alur redaksi tim kecil pada satu perangkat.
+- **Arah S2:** Perancangan hak per peran penulis dan penyunting.
+- **Ukuran:** Kesalahan tahap, pemahaman peran.
+- **Perhatikan:** Tanpa login, siapa pun dapat memajukan status. Template tidak menerbitkan situs publik.
+
+### 7.10 Pribadi, acara, dan utilitas
+
+**Contoh template:** To-Do Pribadi. **Tabel:** proyek, tugas. **Alur status:** Baru → Dikerjakan → Selesai.
+
+- **Arah S1:** Uji kebergunaan awal.
+- **Arah S2:** Studi pemakaian berulang selama beberapa minggu.
+- **Ukuran:** Retensi, frekuensi pakai, alasan berhenti.
+- **Perhatikan:** Data hilang bila penyimpanan peramban dibersihkan; antisipasi dalam desain studi jangka panjang.
+
+### 7.11 Teknologi dan pemantauan
+
+**Contoh template:** Status Page dan Insiden. **Tabel:** layanan, insiden. **Alur status:** Investigasi → Perbaikan → Selesai.
+
+- **Arah S1:** Pencatatan insiden manual.
+- **Arah S2:** Perancangan pengumpulan data otomatis lalu perbandingannya.
+- **Ukuran:** Waktu pencatatan, insiden terlewat.
+- **Perhatikan:** Semua data diisi manual; jangan menyebutnya pemantauan real-time.
+
+### 7.12 Membaca alur status dengan kritis
+
+Tombol Lanjut pada kit memindahkan status ke urutan berikutnya dalam daftar alur. Pada 15 template, pilihan **Batal** berada di ujung daftar itu. Akibatnya, rekaman yang sudah berstatus akhir, misalnya Checkout atau Selesai, masih menawarkan tombol “Lanjut: Batal”. Pembatalan juga tidak tersedia sebagai cabang dari tahap awal lewat tombol tersebut. Template yang terdampak antara lain Reservasi Hotel, Rental Kendaraan, Booking Klinik, dan E-Voting (Sah → Batal).
+
+Temuan ini berasal dari pembacaan kode, bukan uji dengan pengguna. Ia dapat menjadi bahan penelitian: rancang alur bercabang (status akhir dan pembatalan dipisahkan), lalu bandingkan kesalahan status sebelum dan sesudahnya. Sebelum mengutipnya, periksa kembali pada versi yang Anda gunakan.
+
+### 7.13 Latihan
+
+Pilih satu template di luar contoh di atas. Baca berkas data dan config.js-nya, tulis tabel dan alur statusnya, lalu temukan satu aturan domain yang belum diterapkan. Rumuskan aturan itu sebagai calon kontribusi beserta cara mengujinya.
 
 ## Bab 8. Contoh Lengkap: Rancangan Penelitian Aplikasi Antrian
 
