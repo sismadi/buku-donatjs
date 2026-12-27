@@ -34,3 +34,10 @@ Ekspor naskah ke PDF, hitung halaman, review, lalu perdalam bab yang tipis.
 - Naskah di tautan artifact BELUM diperbarui; samakan dulu sebelum menyunting di sana.
 - Pernyataan komersial disesuaikan: template gratis (MIT), jasa pemasangan dan dukungan berbayar (Pengungkapan, 2.3, 6.4).
 - SEBELUM TERBIT: gabungkan branch docs/readme di donatjs-app (LICENSE MIT dan halaman harga). Per 27 Desember 2026 main masih memuat harga lama dan belum ada LICENSE.
+
+## Penggabungan 27 Desember 2026
+
+- Tambahan Bab 2 (2.6-2.8), Bab 3 (3.6-3.8), Bab 5 (5.6-5.9), dan Lampiran D sudah digabung ke naskah utama.
+- Belum digabung: tambahan glosarium dan daftar pustaka (DOI perlu diverifikasi dulu).
+- Bab-4-6-7-tambahan.md jangan digabung: isinya draf lama, naskah utama sudah diperdalam.
+- gabung.py jangan dijalankan lagi pada naskah ini.
