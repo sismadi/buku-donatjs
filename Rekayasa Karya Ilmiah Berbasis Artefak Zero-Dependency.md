@@ -74,6 +74,7 @@ Wawan Sismadi
 - Lampiran A. CITATION.cff, Matriks Modifikasi, dan CHANGELOG Riset
 - Lampiran B. Daftar Periksa Pra-Submit
 - Lampiran C. Katalog 127 Template
+- Lampiran D. Instrumen Contoh untuk Studi Antrian
 - Glosarium
 - Daftar Pustaka
 - Tentang Penulis
@@ -243,6 +244,31 @@ Penelitian yang melibatkan manusia memerlukan persetujuan berdasarkan informasi 
 
 Ungkapkan alat yang dipakai dan untuk apa. AI tidak dapat menjadi penulis karena tidak dapat memikul tanggung jawab. Periksa setiap rujukan hasil AI ke sumber aslinya. Kebijakan jurnal berbeda-beda, jadi baca petunjuk penulis sebelum mengirim.
 
+### 2.6 Tiga kasus untuk didiskusikan
+
+**Kasus 1: ganti label.** Seorang mahasiswa mengganti nama organisasi, warna, dan status pada template Antrian, lalu menulis "kami mengembangkan sistem antrean". Masalahnya, kerangka program diaku sebagai karya sendiri. Perbaikan: sebut pekerjaan itu sebagai konfigurasi, lalu tentukan pertanyaan yang dijawab lewat pengujian.
+
+**Kasus 2: dua naskah kembar.** Evaluasi yang sama dijalankan pada template Laundry dan Bengkel, lalu ditulis sebagai dua artikel dengan metode dan pembahasan hampir identik. Perbaikan: gabungkan sebagai studi dua kasus, kecuali keduanya menjawab pertanyaan yang berbeda.
+
+**Kasus 3: pembimbing sebagai pencipta.** Mahasiswa merasa sungkan melaporkan bahwa pengguna gagal menyelesaikan tugas. Perbaikan: sepakati sejak proposal bahwa hasil negatif wajib dilaporkan, dan catat kesepakatan itu.
+
+### 2.7 Catatan peran
+
+Isi sejak awal penelitian, lalu perbarui menjelang pengiriman.
+
+| Peran (CRediT) | Nama | Bukti kerja |
+| --- | --- | --- |
+| Conceptualization | | |
+| Software | | |
+| Investigation | | |
+| Formal analysis | | |
+| Writing – original draft | | |
+| Supervision | | |
+
+### 2.8 Latihan
+
+Pilih satu kasus pada 2.6. Tulis pernyataan konflik kepentingan yang sesuai, lalu periksa apakah setiap kalimatnya benar-benar dapat dibuktikan.
+
 ## Bab 3. Sitasi Perangkat Lunak: DataCite, Crossref, dan ORCID
 
 Kredibilitas dibangun dengan memisahkan fungsi pengenal yang saling merujuk.
@@ -281,6 +307,29 @@ Prinsip sitasi perangkat lunak FORCE11 menekankan pengakuan, pengenal unik, pers
 ### 3.5 Sinkronisasi ORCID
 
 Pastikan setiap penulis memiliki ORCID iD, cantumkan di naskah dan di metadata arsip, lalu periksa apakah entri perangkat lunak dan publikasi muncul di profil. Sinkronisasi otomatis tidak selalu terjadi, sehingga perlu dicek manual.
+
+### 3.6 Alur dari rilis ke sitasi
+
+1. Bekukan artefak yang akan diuji, termasuk salinan kit.
+2. Beri tag rilis dan catat hash commit.
+3. Buat checksum.
+4. Arsipkan pada repositori yang memberi pengenal persisten, sepanjang lisensi mengizinkan.
+5. Cantumkan DOI versi di metode dan daftar pustaka.
+6. Jika artefak berubah setelah uji, buat versi baru. Jangan mengganti isi versi lama.
+
+### 3.7 Lemah dan lebih kuat
+
+| Lemah | Lebih kuat |
+| --- | --- |
+| "Aplikasi dapat diakses di app.donat.id." | Nama artefak, versi, pengenal atau hash commit, dan tanggal akses |
+| "Menggunakan DonatJS versi terbaru." | Versi atau tag yang benar-benar diuji |
+| Tangkapan layar sebagai rujukan | Arsip kode yang dapat diperiksa |
+
+Jika DOI belum ada, jangan menulis nomor sementara yang tampak seperti DOI. Gunakan tag, hash commit, dan URL repositori.
+
+### 3.8 Latihan
+
+Buat satu entri sitasi untuk artefak yang Anda pakai. Minta rekan menemukan versi yang sama hanya dari entri tersebut.
 
 ## Bab 4. Perumusan Judul, Masalah, dan Batasan per Jenjang
 
@@ -409,6 +458,37 @@ Skrip dari kit berjalan dengan hak penuh halaman. Untuk penggunaan nyata, pertim
 ### 5.5 Analisis data
 
 Tentukan uji sebelum melihat hasil. Untuk perbandingan dua kondisi pada orang yang sama, uji-t berpasangan dipakai bila selisihnya mendekati normal, atau Wilcoxon signed-rank bila tidak. Laporkan ukuran efek dan interval kepercayaan, bukan hanya nilai p. Acak urutan kondisi untuk mengurangi efek belajar. Untuk studi kasus, triangulasikan observasi, wawancara, dan log (Runeson & Höst, 2009).
+
+### 5.6 Memilih metode
+
+| Jenis pertanyaan | Metode yang sesuai | Keluaran |
+| --- | --- | --- |
+| Dapatkah pengguna menyelesaikan tugas? | Uji kebergunaan | Tingkat keberhasilan, daftar hambatan |
+| Apakah lebih cepat dari cara lama? | Eksperimen within-subject | Selisih waktu dan interval kepercayaan |
+| Mengapa dipakai atau ditinggalkan? | Studi kasus, wawancara | Tema dan penjelasan kontekstual |
+| Seberapa ringan aplikasinya? | Pengukuran kinerja berulang | Median dan sebaran |
+| Adakah celah tertentu? | Uji terhadap model ancaman | Temuan per vektor |
+
+### 5.7 Contoh hitung SUS
+
+Jawaban satu partisipan untuk butir 1 sampai 10: 4, 2, 5, 1, 4, 2, 4, 2, 5, 1.
+
+- Butir ganjil (4, 5, 4, 4, 5), masing-masing dikurangi 1: 3 + 4 + 3 + 3 + 4 = 17.
+- Butir genap (2, 1, 2, 2, 1), dihitung 5 dikurangi jawaban: 3 + 4 + 3 + 3 + 4 = 17.
+- Skor: (17 + 17) × 2,5 = **85**.
+
+Hitung skor setiap partisipan lebih dulu, baru ringkas seluruhnya.
+
+### 5.8 Sebelum mengambil data
+
+- Lakukan uji coba kecil untuk menemukan instruksi yang membingungkan.
+- Tetapkan definisi "kesalahan" dan "tugas selesai".
+- Tentukan perlakuan untuk data hilang dan partisipan yang berhenti.
+- Jangan gabungkan data uji coba dengan data utama.
+
+### 5.9 Latihan
+
+Ubah dua jawaban pada contoh 5.7, hitung ulang skornya, lalu jelaskan mengapa hasilnya bukan persentase.
 
 ## Bab 6. Struktur Naskah, Pelaporan Artefak, dan Reproduksibilitas
 
@@ -811,6 +891,76 @@ Nama sesuai laman app.donat.id (diakses 27 Desember 2026), dengan sedikit penyin
 **10. Pribadi, acara, dan utilitas (108–119).** Manajemen Hobi dan Koleksi; Manajemen Pemilu; Polling dan E-Voting Organisasi; Survey dan Form Builder; Wedding dan Event Planner; BI dan Dashboard; Fitness Tracker; Konverter File (Pencatat); Note-taking; Resep dan Meal Planner; To-Do Pribadi; Travel Planner.
 
 **11. Teknologi dan pemantauan (120–127).** API Gateway dan Developer Portal (Dokumentasi); Chatbot Builder; Cloud Storage (Katalog); DevOps Dashboard (Pencatat); IoT Dashboard dan Smart Home (Pencatat); Monitoring dan Analytics (Pencatat); Smart City Dashboard; Status Page dan Incident Management.
+
+## Lampiran D. Instrumen Contoh untuk Studi Antrian
+
+Instrumen ini melengkapi rancangan pada Bab 8. Sesuaikan dengan ketentuan komite etik dan program studi, lalu uji coba sebelum dipakai.
+
+### D.1 Lembar persetujuan
+
+**Judul penelitian:** [judul]
+**Peneliti dan kontak:** [nama, institusi, surel]
+
+Saya telah mendapat penjelasan bahwa:
+
+- tujuan penelitian adalah membandingkan pencatatan antrean di kertas dan di aplikasi;
+- sesi berlangsung sekitar [durasi] menit dan memakai data fiktif;
+- yang dicatat adalah waktu, kesalahan, jawaban kuesioner, dan wawancara singkat;
+- yang dinilai adalah aplikasi dan cara kerja, bukan kemampuan saya;
+- keikutsertaan bersifat sukarela, dan saya dapat berhenti kapan saja tanpa sanksi;
+- data disimpan dengan kode, diakses oleh [siapa], dan dihapus pada [kapan];
+- kepentingan peneliti: [ungkapkan hubungan dengan pembuat atau penjual artefak].
+
+☐ Saya bersedia ikut. ☐ Saya mengizinkan suara saya direkam.
+
+Kode partisipan: ____ Tanggal: ____ Tanda tangan: ____
+
+Simpan lembar bertanda tangan terpisah dari data penelitian.
+
+### D.2 Naskah pembuka fasilitator
+
+"Terima kasih sudah bersedia. Kami menguji aplikasi dan cara kerjanya, bukan Anda. Jika ada yang membingungkan, itu informasi yang kami cari. Selama tugas berlangsung saya tidak akan memberi petunjuk. Silakan katakan jika ingin berhenti."
+
+### D.3 Lembar observasi
+
+Kode: ____ Urutan: K-A / A-K Set data: 1 / 2
+
+| Tugas | Kondisi | Waktu (detik) | Selesai benar | Jumlah kesalahan | Dibantu | Catatan |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. Daftarkan tiket | | | | | | |
+| 2. Panggil berikutnya | | | | | | |
+| 3. Selesaikan tiket | | | | | | |
+| 4. Cari tiket | | | | | | |
+| 5. Rekap per layanan | | | | | | |
+| 6. Ekspor CSV (aplikasi saja) | A | | | | | |
+
+### D.4 Definisi penskoran
+
+| Istilah | Definisi kerja |
+| --- | --- |
+| Selesai benar | Hasil akhir sama dengan kunci jawaban, tanpa bantuan |
+| Kesalahan | Data salah, terlewat, atau tercatat ganda pada hasil akhir |
+| Dibantu | Fasilitator memberi petunjuk; tugas tidak dihitung selesai mandiri |
+| Waktu | Dari instruksi selesai dibaca sampai partisipan menyatakan selesai |
+
+### D.5 Panduan wawancara singkat
+
+1. Bagian mana yang paling mudah, dan mengapa?
+2. Kapan Anda ragu atau bingung?
+3. Apa yang hilang dibandingkan cara kertas?
+4. Dalam keadaan apa Anda tidak mau memakai aplikasi ini?
+5. Apa lagi yang perlu kami ketahui?
+
+### D.6 Kuesioner kebergunaan
+
+Gunakan sepuluh butir SUS dari terjemahan Indonesia yang telah diuji validitasnya, dan cantumkan sumbernya. Penskoran dijelaskan pada Bab 5.2.
+
+### D.7 Pemeriksaan sebelum setiap sesi
+
+- ☐ Data aplikasi dikembalikan ke kondisi awal.
+- ☐ Versi kit dan template sama dengan yang dikunci.
+- ☐ Set data dan urutan kondisi sesuai daftar acak.
+- ☐ Perangkat, peramban, dan pencatat waktu siap.
 
 ## Glosarium
 
