@@ -32,4 +32,5 @@ Ekspor naskah ke PDF, hitung halaman, review, lalu perdalam bab yang tipis.
 - Bab 4 (4.4–4.7), Bab 6 (6.5–6.10), dan Bab 7 (7.1–7.13) diperdalam di salinan repositori.
 - Ukuran tiga berkas dikoreksi menjadi 14–17 KB (diukur pada commit c335a80 donatjs-app).
 - Naskah di tautan artifact BELUM diperbarui; samakan dulu sebelum menyunting di sana.
-- Cek ulang klaim komersial/lisensi (Pengungkapan, 6.4) bila perubahan MIT di donatjs-app digabung.
+- Pernyataan komersial disesuaikan: template gratis (MIT), jasa pemasangan dan dukungan berbayar (Pengungkapan, 2.3, 6.4).
+- SEBELUM TERBIT: gabungkan branch docs/readme di donatjs-app (LICENSE MIT dan halaman harga). Per 27 Desember 2026 main masih memuat harga lama dan belum ada LICENSE.

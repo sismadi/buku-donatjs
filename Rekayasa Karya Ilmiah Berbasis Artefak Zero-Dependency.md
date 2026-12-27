@@ -53,7 +53,7 @@ Wawan Sismadi
 
 ## Pernyataan Pengungkapan
 
-**Konflik kepentingan.** Penulis adalah pencipta DonatJS, pemilik PT Sismadi Langit Solusi yang memegang merek DonatJS, dan menawarkan template yang dibahas secara komersial. Buku ini bukan evaluasi independen.
+**Konflik kepentingan.** Penulis adalah pencipta DonatJS, pemilik PT Sismadi Langit Solusi yang memegang merek DonatJS, dan menawarkan jasa pemasangan serta dukungan berbayar untuk template yang dibahas. Template dan DonatJS Kit sendiri gratis di bawah lisensi MIT. Buku ini bukan evaluasi independen.
 
 **Kekayaan intelektual.** Merek DonatJS terdaftar (IDM001514641). Sistem rendering antarmuka web berbasis dokumen data terstruktur masih berstatus **permohonan** paten sederhana (S00202603129) dan belum boleh disebut telah diberi paten. Hak cipta DonatJS Kit tercatat dengan nomor EC002026252456.
 
@@ -233,7 +233,7 @@ Ketika pembimbing sekaligus pencipta artefak mengevaluasinya bersama mahasiswa, 
 - Laporkan hasil negatif.
 - Cantumkan pernyataan Competing Interests dan peran CRediT.
 
-Contoh pernyataan: “Penulis kedua adalah pencipta DonatJS dan pemilik perusahaan yang menawarkannya secara komersial. Ia tidak terlibat dalam rekrutmen responden maupun penilaian tugas.” Cantumkan hanya jika kalimat tersebut benar.
+Contoh pernyataan: “Penulis kedua adalah pencipta DonatJS dan pemilik perusahaan yang menawarkan jasa berbayar terkait artefak tersebut. Ia tidak terlibat dalam rekrutmen responden maupun penilaian tugas.” Cantumkan hanya jika kalimat tersebut benar.
 
 ### 2.4 Persetujuan responden dan data pribadi
 
@@ -442,7 +442,7 @@ Pola: “Kerangka rendering, tabel, cetak, dan CSV berasal dari DonatJS Kit. Pen
 - Versi peramban, spesifikasi perangkat, dan tanggal uji.
 - README, lisensi, CITATION.cff, dan CHANGELOG riset.
 
-Uji paket itu di komputer lain sebelum mengirim naskah. Template berbayar atau berlisensi terbatas tidak boleh diunggah ke arsip publik tanpa izin; nyatakan cara penguji memperoleh akses.
+Uji paket itu di komputer lain sebelum mengirim naskah. Template DonatJS dan kitnya berlisensi MIT, sehingga salinannya boleh diarsipkan asalkan pemberitahuan hak cipta dan lisensi disertakan. Untuk komponen atau data lain yang berlisensi terbatas, jangan unggah tanpa izin; nyatakan cara penguji memperoleh akses.
 
 ### 6.5 Menulis subbab artefak
 
