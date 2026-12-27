@@ -27,3 +27,9 @@
 
 ## Langkah berikut yang disarankan
 Ekspor naskah ke PDF, hitung halaman, review, lalu perdalam bab yang tipis.
+
+## Pembaruan 27 Desember 2026 (malam)
+- Bab 4 (4.4–4.7), Bab 6 (6.5–6.10), dan Bab 7 (7.1–7.13) diperdalam di salinan repositori.
+- Ukuran tiga berkas dikoreksi menjadi 14–17 KB (diukur pada commit c335a80 donatjs-app).
+- Naskah di tautan artifact BELUM diperbarui; samakan dulu sebelum menyunting di sana.
+- Cek ulang klaim komersial/lisensi (Pengungkapan, 6.4) bila perubahan MIT di donatjs-app digabung.
