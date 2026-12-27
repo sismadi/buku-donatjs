@@ -41,3 +41,11 @@ Ekspor naskah ke PDF, hitung halaman, review, lalu perdalam bab yang tipis.
 - Belum digabung: tambahan glosarium dan daftar pustaka (DOI perlu diverifikasi dulu).
 - Bab-4-6-7-tambahan.md belum digabung. Subbabnya bentrok nomor, tetapi ada isi yang belum ada di naskah (kalimat berlebihan vs sesuai bukti, matriks klaim dan bukti, empat pertanyaan memilih topik).
 - Bab-2-3-5-tambahan.md, Lampiran-D-instrumen.md, dan gabung.py dihapus setelah penggabungan (masih ada di riwayat Git).
+
+## Verifikasi rujukan 27 Desember 2026
+
+- Dicocokkan dengan laman sumber atau indeks: Bangor, Brooke, Hevner, Krueger, Peffers, Runeson, Smith, RFC 7519, RFC 7636, OpenID Connect Core (errata set 2), dan 4 artikel Sismadi.
+- Judul UU 27/2022 hanya dicocokkan lewat hasil pencarian.
+- Belum terverifikasi: buku Sismadi (2024, P4I), juga tidak dikutip di teks; status berlaku Permendikbudristek 39/2021.
+- Glosarium dan daftar pustaka tambahan sudah digabung; berkas drafnya dihapus.
+
