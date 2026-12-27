@@ -37,7 +37,8 @@ Ekspor naskah ke PDF, hitung halaman, review, lalu perdalam bab yang tipis.
 
 ## Penggabungan 27 Desember 2026
 
-- Tambahan Bab 2 (2.6-2.8), Bab 3 (3.6-3.8), Bab 5 (5.6-5.9), dan Lampiran D sudah digabung ke naskah utama.
-- Belum digabung: tambahan glosarium dan daftar pustaka (DOI perlu diverifikasi dulu).
-- Bab-4-6-7-tambahan.md jangan digabung: isinya draf lama, naskah utama sudah diperdalam.
-- gabung.py jangan dijalankan lagi pada naskah ini.
+- Sudah di naskah: tambahan Bab 2, 3, 5; Bab 9, 10, 11; Lampiran D dan E; bagian unik draf Bab 4, 6, 7 (4.7, 6.10, 6.11, 7.13); 5 entri pustaka Sismadi (4 artikel dicocokkan dengan laman jurnal; buku P4I 2024 belum diverifikasi).
+- Berkas draf dan gabung.py dihapus (masih ada di riwayat Git).
+- Belum digabung: Daftar-Pustaka-dan-Glosarium.md (verifikasi DOI dulu).
+- Tebal: perkiraan 55 halaman (15,5 x 23 cm, 11 pt), sebelum tata letak.
+- Lampiran E: A13-A15 masih "Belum diperiksa" dan beberapa commit belum dicatat.

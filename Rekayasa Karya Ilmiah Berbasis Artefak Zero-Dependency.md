@@ -71,10 +71,14 @@ Wawan Sismadi
 - Bab 6. Struktur Naskah, Pelaporan Artefak, dan Reproduksibilitas
 - Bab 7. Pemetaan Sebelas Kelompok Katalog ke Topik Riset
 - Bab 8. Contoh Lengkap: Rancangan Penelitian Aplikasi Antrian
+- Bab 9. Jejak Penelitian DonatJS: Membaca Bukti secara Kritis
+- Bab 10. Rekayasa Aplikasi Deklaratif: Bedah DonatJS Kit
+- Bab 11. Studi Kasus Templat: dari Konfigurasi ke Pertanyaan Penelitian
 - Lampiran A. CITATION.cff, Matriks Modifikasi, dan CHANGELOG Riset
 - Lampiran B. Daftar Periksa Pra-Submit
 - Lampiran C. Katalog 127 Template
 - Lampiran D. Instrumen Contoh untuk Studi Antrian
+- Lampiran E. Daftar Artefak
 - Glosarium
 - Daftar Pustaka
 - Tentang Penulis
@@ -397,7 +401,16 @@ Pisahkan tiga hal yang sering tercampur:
 - **Keterbatasan** adalah hal yang membatasi kekuatan temuan, misalnya uji di ruang simulasi.
 - **Asumsi** adalah hal yang dianggap benar tanpa diuji, misalnya peserta sudah terbiasa memakai peramban.
 
-### 4.7 Latihan
+### 4.7 Menulis kalimat kontribusi
+
+Gunakan pola: untuk **siapa**, dalam **konteks** apa, penelitian menghasilkan **apa**, dibuktikan dengan **apa**.
+
+- Lemah: "Penelitian ini membuat aplikasi antrean modern."
+- Lebih kuat: "Penelitian ini mendokumentasikan adaptasi template Antrian untuk satu loket dan membandingkan waktu serta kesalahan rekapnya dengan pencatatan kertas."
+
+Hindari kata "pertama", "baru", atau "unggul" tanpa penelusuran pustaka dan pembanding.
+
+### 4.8 Latihan
 
 Pilih satu template. Tulis gejala, masalah praktis, kesenjangan pengetahuan, dan pertanyaan penelitian dalam satu kalimat masing-masing. Lengkapi matriks keselarasan, lalu minta rekan menunjuk satu klaim di kolom terakhir yang melebihi datanya.
 
@@ -585,7 +598,26 @@ Langkah terakhir penting: satu alamat yang terlewat membuat hasil replikasi berg
 
 Catat setiap perbedaan antara rencana dan pelaksanaan, misalnya peserta yang gugur, tugas yang diperbaiki setelah studi pendahuluan, atau pembaruan peramban di tengah pengumpulan data. Laporkan beserta dampaknya. Penyimpangan yang dilaporkan lebih dapat dipercaya daripada pelaksanaan yang tampak sempurna tanpa catatan.
 
-### 6.10 Latihan
+### 6.10 Kalimat yang berlebihan dan yang sesuai bukti
+
+| Bagian | Berlebihan | Sesuai bukti |
+| --- | --- | --- |
+| Abstrak | "Sistem terintegrasi dan aman." | "Prototipe satu perangkat tanpa sinkronisasi data." |
+| Metode | "Aplikasi dikembangkan dari awal." | "Aplikasi diadaptasi dari template Antrian; perubahan dirinci pada matriks." |
+| Hasil | "Aplikasi terbukti efektif." | "Median waktu tugas adalah [nilai] detik." |
+| Kesimpulan | "Dapat diterapkan di semua instansi." | "Temuan berlaku pada konteks uji; konteks lain perlu replikasi." |
+
+### 6.11 Matriks klaim dan bukti
+
+Daftar setiap klaim di abstrak dan kesimpulan, lalu tunjuk buktinya. Klaim tanpa bukti dihapus atau dipindahkan ke saran.
+
+| Klaim | Bukti | Lokasi di naskah | Batas |
+| --- | --- | --- | --- |
+| Dapat dibuka offline setelah kunjungan pertama | Uji mode pesawat pada perangkat studi | [subbab] | Perangkat dan peramban yang diuji |
+| Data CSV utuh setelah ekspor-impor | Skenario C1 sampai C7 (Bab 8.5) | [subbab] | Berkas uji yang dipakai |
+| Mudah digunakan | Skor SUS dan uji tugas | [subbab] | Partisipan studi |
+
+### 6.12 Latihan
 
 Susun paket replikasi untuk satu template yang belum diubah. Minta rekan menjalankannya di komputer lain hanya dengan README. Setiap pertanyaan yang ia ajukan menunjukkan isi README yang kurang.
 
@@ -714,7 +746,18 @@ Tombol Lanjut pada kit memindahkan status ke urutan berikutnya dalam daftar alur
 
 Temuan ini berasal dari pembacaan kode, bukan uji dengan pengguna. Ia dapat menjadi bahan penelitian: rancang alur bercabang (status akhir dan pembatalan dipisahkan), lalu bandingkan kesalahan status sebelum dan sesudahnya. Sebelum mengutipnya, periksa kembali pada versi yang Anda gunakan.
 
-### 7.13 Latihan
+### 7.13 Memilih topik dari katalog
+
+Jangan mulai dari aplikasi yang paling menarik. Mulai dari empat pertanyaan:
+
+1. Apakah ada pengguna nyata yang dapat diamati dan bersedia berpartisipasi?
+2. Apakah masalahnya dapat diukur?
+3. Apakah dapat diuji dengan data fiktif atau teranonimkan?
+4. Apakah tujuan penelitian masih dapat dicapai dengan batas template?
+
+Jika salah satu jawabannya tidak, ganti topik atau nyatakan pengembangan tambahan yang harus dibuat dan diuji.
+
+### 7.14 Latihan
 
 Pilih satu template di luar contoh di atas. Baca berkas data dan config.js-nya, tulis tabel dan alur statusnya, lalu temukan satu aturan domain yang belum diterapkan. Rumuskan aturan itu sebagai calon kontribusi beserta cara mengujinya.
 
@@ -789,6 +832,237 @@ Waktu dan jumlah kesalahan dianalisis dengan uji berpasangan sesuai sebaran seli
 ### 8.8 Keterbatasan yang sudah dapat diduga
 
 Studi hanya mencakup satu petugas per perangkat, tidak menguji sinkronisasi layar antrean antarperangkat, berlangsung dalam situasi simulasi, dan menilai penggunaan jangka pendek. Keterlibatan pencipta artefak sebagai penulis tetap menjadi sumber bias yang harus diungkapkan.
+
+## Bab 9. Jejak Penelitian DonatJS: Membaca Bukti secara Kritis
+
+Setelah membaca bab ini, pembaca diharapkan dapat (1) merangkum penelitian terbit yang berkaitan dengan DonatJS, (2) membedakan temuan dari klaim, dan (3) merancang penelitian lanjutan yang menutup celah bukti.
+
+Penulis buku ini adalah pencipta DonatJS dan penulis studi yang dibahas. Bab ini karena itu merupakan telaah diri, bukan tinjauan independen.
+
+### 9.1 Peta penelitian
+
+| Studi | Fokus | Hubungan dengan DonatJS |
+| --- | --- | --- |
+| Sismadi dkk. (2025a) | Perbandingan DonatJS, Laravel, dan CodeIgniter pada sistem presensi wajah | Langsung: DonatJS diuji |
+| Sismadi dkk. (2025b) | Aplikasi bank sampah berarsitektur microservice | Langsung: dibangun dengan DonatJS |
+| Sismadi dkk. (2026) | Presensi wajah dengan WebAssembly dan microservices pada LMS | Tidak langsung: abstrak tidak menyebut DonatJS |
+
+Studi ujian daring dengan framework KTUPAD (Sismadi dkk., 2021) mendahului rangkaian ini. KTUPAD adalah framework PHP, sehingga hasilnya tidak boleh dipakai sebagai bukti tentang DonatJS.
+
+### 9.2 Perbandingan framework pada presensi wajah
+
+Sismadi dkk. (2025a) mengukur tiga aplikasi dengan Google Lighthouse pada perangkat Intel Core i5 dengan RAM 8 GB, masing-masing tiga kali.
+
+| Framework | FCP (ms) | LCP (ms) | TBT (ms) | CLS | Speed Index (ms) |
+| --- | --- | --- | --- | --- | --- |
+| DonatJS | 1200 | 2100 | 450 | 0,10 | 1800 |
+| Laravel | 1300 | 2200 | 470 | 0,15 | 2000 |
+| CodeIgniter | 1400 | 2300 | 490 | 0,18 | 2100 |
+
+Studi yang sama melaporkan akurasi pengenalan wajah 92%, dengan penurunan pada pencahayaan kurang dan sudut yang tidak ideal, serta kesulitan mengintegrasikan OpenCV dengan DonatJS.
+
+**Pembacaan kritis**
+
+- Pada semua metrik di tabel, nilai lebih kecil berarti lebih baik. DonatJS memiliki TBT terendah dan CodeIgniter tertinggi. Pernyataan bahwa CodeIgniter lebih stabil pada beban berat tidak didukung oleh angka TBT tersebut.
+- Selisih antar-framework kecil, hanya tiga kali pengukuran, dan sebaran tidak dilaporkan. Data ini belum cukup untuk menyimpulkan keunggulan.
+- Ketiga nilai TBT berada di atas 200 ms, batas "baik" yang lazim dipakai Lighthouse.
+- DonatJS bekerja di sisi klien, sedangkan Laravel dan CodeIgniter di sisi server. Kesetaraan fungsi dan kondisi pengujian perlu dijelaskan (lihat Bab 5.3).
+- Akurasi 92% perlu disertai jumlah subjek, jumlah percobaan, dan ambang pencocokan.
+
+### 9.3 Bank sampah digital
+
+Sismadi dkk. (2025b) merancang aplikasi bank sampah dengan arsitektur microservice dan DonatJS melalui empat tahap Extreme Programming: perencanaan, perancangan, pengodean, dan pengujian. Penulis melaporkan FCP dan LCP lebih cepat, Speed Index lebih rendah, serta tata letak lebih stabil dibandingkan Laravel dan CodeIgniter.
+
+Sebelum dipakai sebagai bukti, pembaca perlu memeriksa dari artikel lengkap: aplikasi pembandingnya, jumlah pengulangan, sebaran, dan kondisi jaringan.
+
+### 9.4 Presensi dengan WebAssembly
+
+Sismadi dkk. (2026) memakai Design Science Research. Deteksi dan ekstraksi fitur wajah berjalan di peramban dengan OpenCV.js (WebAssembly), sedangkan autentikasi, pencatatan, dan sesi ditangani layanan di server. Latensi presensi dilaporkan turun sekitar 72% dibandingkan pendekatan monolitik berbasis server, tanpa mengorbankan akurasi.
+
+Studi ini menjawab sebagian kesulitan integrasi pada 9.2 di tingkat arsitektur. Temuannya tidak dapat diatribusikan kepada DonatJS tanpa bukti bahwa kit tersebut bagian dari artefak yang diuji.
+
+### 9.5 Batas generalisasi
+
+1. Studi 2025 terbit sebelum repositori donatjs-kit dibuat (November 2026). Hasilnya tidak boleh dianggap berlaku untuk kit dan 127 template saat ini.
+2. Pencipta framework terlibat sebagai penulis pertama.
+3. Replikasi oleh pihak independen belum ditelusuri secara sistematis.
+4. Pengujian berfokus pada kinerja muat, bukan kebergunaan, keamanan, atau kemudahan pemeliharaan.
+
+### 9.6 Agenda penelitian lanjutan
+
+| Pertanyaan | Rancangan minimum | Perbaikan atas studi terdahulu |
+| --- | --- | --- |
+| Apakah kit saat ini lebih ringan daripada pustaka klien lain? | Aplikasi setara fungsi, minimal 30 pengukuran per kondisi | Baseline setara; median dan sebaran |
+| Berapa biaya kunjungan pertama dan ulang? | Cache kosong dan terisi, jaringan dikunci | Memisahkan efek service worker |
+| Apakah templatenya berguna bagi petugas? | Rancangan Bab 8 | Mengukur manusia, bukan hanya mesin |
+| Dapatkah hasil direplikasi? | Peneliti lain memakai paket Bab 6.4 | Mengurangi bias pencipta |
+
+Angka 30 adalah titik awal usulan. Tetapkan jumlah akhir dari variasi pada uji pendahuluan.
+
+### 9.7 Latihan
+
+Ambil tabel pada 9.2. Tulis dua kesimpulan yang didukung data dan dua yang tidak, beserta alasannya.
+
+## Bab 10. Rekayasa Aplikasi Deklaratif: Bedah DonatJS Kit
+
+Setelah membaca bab ini, pembaca diharapkan dapat (1) menjelaskan pemisahan data, konfigurasi, dan mesin, (2) merancang aplikasi kecil secara deklaratif, dan (3) menurunkan pertanyaan penelitian dari keputusan rancangan.
+
+Uraian bab ini berdasarkan dokumentasi artefak A2 (Lampiran E). Perilaku yang diuraikan belum diverifikasi ulang melalui pengujian untuk buku ini.
+
+### 10.1 Gagasan dasar
+
+Pengembang aplikasi hanya menulis tiga berkas: `index.html`, `config.js`, dan berkas data. Tampilan dan perilaku berada di kit bersama. `config.js` hanya berisi data, tanpa fungsi. Akibatnya, sebagian besar perbedaan antaraplikasi dapat dibaca sebagai perbedaan deklarasi.
+
+| Lapisan | Isi | Pemilik perubahan |
+| --- | --- | --- |
+| Data | Tabel, tipe kolom, contoh rekaman | Pengembang aplikasi |
+| Konfigurasi | Halaman, hitungan, dokumen, laporan, menu | Pengembang aplikasi |
+| Mesin | Daftar, formulir, rute, cetak, grafik | Pemelihara kit |
+
+Pemisahan ini merupakan bentuk penggunaan ulang perangkat lunak (Krueger, 1992). Kebutuhan yang tidak dapat dinyatakan lewat konfigurasi diselesaikan dengan memperluas kit.
+
+### 10.2 Skema data ringkas
+
+```js
+var dataset = {
+  kategori: _T("kode|nama|status:option:Aktif,Nonaktif",
+               [["K01", "Makanan", "Aktif"]]),
+  produk: _T("kode|nama|kategori_id:ref:kategori|stok:number|harga:rp",
+             [ /* baris contoh */ ])
+};
+```
+
+Setiap kolom ditulis sebagai nama, tipe, dan argumen. Tipe yang tersedia meliputi teks, area teks, angka, rupiah, tanggal, pilihan, dan acuan ke tabel lain. Dari satu deklarasi ini mesin dapat menurunkan kolom daftar, filter, formulir, dan pencarian.
+
+### 10.3 Hitungan tanpa kode
+
+Kolom hitung dinyatakan dengan empat rumus: perkalian, pengurangan, penjumlahan baris anak, dan banyaknya baris anak. Contohnya, total penjualan adalah jumlah subtotal pada tabel rincian.
+
+Batas ekspresi ini disengaja. Konfigurasi tetap mudah diperiksa, tetapi aturan seperti pengurangan stok otomatis atau denda berdasarkan tanggal berada di luar lingkup kit.
+
+### 10.4 Alur, dokumen, dan laporan
+
+- Alur status ditulis sebagai urutan nilai, lalu mesin menyediakan tombol lanjut.
+- Tabel anak tampil sebagai tab pada halaman rincian dan dapat bersarang.
+- Dokumen cetak (nota, struk, kwitansi, surat) berasal dari satu definisi data.
+- Laporan mengelompokkan menurut acuan, bulan, atau pilihan.
+
+### 10.5 Kompatibilitas sebagai keputusan arsitektur
+
+Semua aplikasi memuat kit yang sama, sehingga satu perubahan berdampak pada semuanya. Dokumentasi menetapkan aturan: perubahan harus kompatibel mundur, dan perubahan yang merusak diterbitkan pada jalur berversi. Ini memudahkan perbaikan massal, tetapi juga memperluas dampak kesalahan. Untuk penelitian, kunci salinan kit (Bab 3.2).
+
+### 10.6 Antarmuka menurut lebar layar
+
+Menu tampil sebagai sidebar pada layar lebar dan menjadi lima slot pada layar paling lebar 700 piksel. Menu aksi tabel tampil sebagai popover di desktop dan lembar bawah di ponsel. Dokumentasi mencatat rentang 451 sampai 700 piksel belum diuji.
+
+### 10.7 Apa yang sudah dan belum diuji
+
+| Sudah diuji di Chromium (menurut dokumentasi) | Belum diuji |
+| --- | --- |
+| Landing, dasbor, profil, daftar | Lebar 451–700 piksel |
+| Rincian bertab, alur status, tambah item | Penyimpanan lokal penuh |
+| Laporan, dokumen cetak di layar | Hasil PDF dari templat baru |
+|  | Cetak di Firefox dan Safari |
+|  | Opsi tema, hero, dan ikon kartu |
+
+Daftar "belum diuji" adalah bahan penelitian yang siap dikerjakan.
+
+### 10.8 Pertanyaan penelitian turunan
+
+| Keputusan rancangan | Pertanyaan | Ukuran |
+| --- | --- | --- |
+| Konfigurasi tanpa fungsi | Apakah pemula lebih sedikit membuat kesalahan dibanding menulis kode antarmuka? | Jumlah galat, waktu tugas |
+| Skema satu baris per tabel | Seberapa mudah skema dipahami pembaca baru? | Skor pemahaman |
+| Kit bersama | Berapa aplikasi terdampak oleh satu perubahan yang merusak? | Uji regresi |
+| Perluasan hanya di kit | Berapa persen kebutuhan domain tidak terpenuhi konfigurasi? | Analisis kesenjangan per kelompok katalog |
+
+### 10.9 Latihan
+
+Pilih satu proses peminjaman alat. Tulis tabelnya dengan notasi 10.2, tentukan satu kolom hitung dan satu alur status, lalu catat satu kebutuhan yang tidak dapat dinyatakan lewat konfigurasi.
+
+## Bab 11. Studi Kasus Templat: dari Konfigurasi ke Pertanyaan Penelitian
+
+Setelah membaca bab ini, pembaca diharapkan dapat (1) membaca konfigurasi sebuah templat, (2) menemukan aturan domain yang belum dinyatakan, dan (3) mengubah temuan itu menjadi rancangan uji.
+
+Analisis pada bab ini berasal dari pembacaan `config.js` pada artefak A3 (Lampiran E, commit c335a80). Ini analisis dokumen, bukan hasil pengujian di peramban. Setiap dugaan perilaku harus diuji sebelum dikutip sebagai temuan.
+
+### 11.1 Cara membaca templat
+
+| Bagian konfigurasi | Pertanyaan pemeriksa |
+| --- | --- |
+| `appModul` | Entitas apa yang dicatat, dan status apa yang dilaluinya? |
+| `appHitung` | Angka mana yang dihitung mesin? |
+| `appCetak` | Dokumen apa yang keluar dari sistem? |
+| `appLaporan` dan `appBeranda` | Keputusan apa yang dibantu, dan baris mana yang dihitung? |
+| Yang tidak tertulis | Aturan domain apa yang tidak dinyatakan? |
+
+Baris terakhir biasanya paling bernilai bagi peneliti.
+
+### 11.2 Kasus 1: Kasir Toko
+
+**Konteks.** Toko kecil dengan satu petugas perlu mencatat penjualan, mencetak struk, dan melihat omzet.
+
+**Deklarasi.** Entitas kategori, produk, penjualan, dan item penjualan. Status penjualan: Draft, Dibayar, Selesai. Mesin menghitung nilai stok, subtotal, total, dan kembalian. Keluaran berupa struk dan nota dengan jumlah terbilang. Tersedia katalog dengan keranjang dan pembayaran Tunai atau QRIS.
+
+**Temuan pembacaan.**
+
+1. Transaksi dari katalog disimpan langsung berstatus Selesai, sedangkan transaksi lewat daftar melalui tiga status. Ada dua alur untuk peristiwa yang sama.
+2. Indikator omzet hanya menjumlahkan status Selesai. Penjualan berstatus Dibayar tidak terhitung.
+3. Konfigurasi tidak memuat pengurangan stok. Dokumentasi kit menyatakan stok otomatis di luar lingkup.
+4. Berkas gambar QRIS masih kosong, dan pembayaran QRIS dikonfirmasi manual oleh kasir.
+
+**Pertanyaan penelitian.** Seberapa sering omzet di dasbor berbeda dari uang yang diterima, akibat status yang tertinggal?
+
+**Rancangan uji.** Berikan 20 transaksi simulasi dengan kunci jawaban. Bandingkan total uang, total struk, dan omzet dasbor. Catat penyebab setiap selisih.
+
+### 11.3 Kasus 2: Keuangan dan Akuntansi
+
+**Konteks.** Usaha kecil mencatat jurnal berpasangan.
+
+**Deklarasi.** Entitas akun, jurnal, dan baris jurnal. Status: Draft dan Posting. Mesin menghitung total debit, total kredit, selisih, dan banyaknya baris per akun. Keluaran berupa bukti jurnal. Templat menyatakan sendiri bahwa laporan keuangan formal belum ada.
+
+**Temuan pembacaan.**
+
+1. Selisih ditampilkan, tetapi konfigurasi tidak memuat aturan yang melarang posting jurnal tidak seimbang.
+2. Indikator "Total Jurnal" menjumlahkan debit tanpa menyaring status, sehingga Draft ikut terhitung.
+3. Tidak ada deklarasi buku besar, neraca saldo, atau penutupan periode.
+
+**Pertanyaan penelitian.** Apakah menampilkan selisih saja cukup untuk mencegah pengguna memposting jurnal yang tidak seimbang?
+
+**Rancangan uji.** Sisipkan beberapa jurnal tidak seimbang dalam tugas entri. Ukur berapa yang tetap diposting. Bandingkan dengan versi yang mencegah posting. Versi pencegah memerlukan perluasan kit dan dicatat sebagai kontribusi peneliti.
+
+### 11.4 Kasus 3: Perpustakaan
+
+**Konteks.** Perpustakaan kecil mencatat koleksi, anggota, dan sirkulasi.
+
+**Deklarasi.** Entitas kategori, buku, anggota, peminjaman, dan item peminjaman. Status: Dipinjam dan Dikembalikan. Mesin menghitung jumlah buku per peminjaman. Keluaran berupa bukti peminjaman, rekap koleksi, dan laporan bulanan.
+
+**Temuan pembacaan.**
+
+1. Denda merupakan kolom isian, bukan hitungan dari tanggal jatuh tempo.
+2. Indikator "Belum Kembali" menghitung semua peminjaman berstatus Dipinjam, tanpa memisahkan yang terlambat.
+3. Konfigurasi tidak memuat perubahan stok saat buku dipinjam atau dikembalikan.
+
+**Pertanyaan penelitian.** Berapa galat yang timbul bila petugas menghitung denda dan ketersediaan buku secara manual?
+
+**Rancangan uji.** Sediakan skenario peminjaman dengan tanggal dan aturan denda tertulis. Ukur ketepatan denda, ketepatan jawaban "apakah buku tersedia", dan waktu penyelesaian.
+
+### 11.5 Analisis lintas kasus
+
+| Aspek | Kasir | Keuangan | Perpustakaan |
+| --- | --- | --- | --- |
+| Alur status | 3 tahap | 2 tahap | 2 tahap |
+| Hitungan mesin | Perkalian, jumlah, selisih | Jumlah, selisih, cacah | Jumlah |
+| Efek antartabel | Stok tidak berubah | Saldo akun tidak dideklarasikan | Stok tidak berubah |
+| Aturan validasi domain | Tidak dideklarasikan | Tidak dideklarasikan | Tidak dideklarasikan |
+
+Pola yang muncul: templat menyatakan **apa yang dicatat** dengan ringkas, tetapi **aturan yang harus dipatuhi** belum dapat dinyatakan lewat konfigurasi. Ini dugaan dari tiga kasus yang dipilih secara sengaja, sehingga belum dapat digeneralisasi ke 127 templat.
+
+Dugaan tersebut menghasilkan satu agenda rekayasa dan penelitian: merancang aturan deklaratif, misalnya syarat sebelum status berubah dan efek terhadap tabel lain, lalu menguji apakah galat turun tanpa membuat konfigurasi terlalu sulit dibaca.
+
+### 11.6 Latihan
+
+Pilih satu templat lain. Isi tabel pada 11.1, tulis tiga temuan pembacaan, buktikan satu temuan lewat pengujian di peramban, lalu laporkan apakah dugaan awal Anda benar.
 
 ## Lampiran A. CITATION.cff, Matriks Modifikasi, dan CHANGELOG Riset
 
@@ -962,6 +1236,33 @@ Gunakan sepuluh butir SUS dari terjemahan Indonesia yang telah diuji validitasny
 - ☐ Set data dan urutan kondisi sesuai daftar acak.
 - ☐ Perangkat, peramban, dan pencatat waktu siap.
 
+## Lampiran E. Daftar Artefak
+
+Repositori dicantumkan sebagai **artefak**, bukan referensi, dan tidak masuk Daftar Pustaka. Semua beralamat di `github.com/sismadi/<nama>`. Daftar mencakup repositori publik yang cocok dengan kata "donat" per 27 Desember 2026. Isinya tidak seluruhnya diperiksa.
+
+| Kode | Artefak | Peran | Commit (tanggal) |
+| --- | --- | --- | --- |
+| A1 | DonatJS | Framework MVC generasi awal | 24337b2 (3 Jul 2025) |
+| A2 | donatjs-kit | Kit bersama | e44df62 (26 Des 2026) |
+| A3 | donatjs-app | 127 template | c335a80 (26 Des 2026) |
+| A4 | donatjs-sso | Portal SSO (demo) | 845d7e3 (26 Des 2026) |
+| A5 | donatjs-ojs | Jurnal dan buku di Cloudflare Worker + D1 | belum dicatat |
+| A6 | donatjs-learn | Aplikasi pembelajaran | belum dicatat |
+| A7 | DonatJS-LMS | LMS | belum dicatat |
+| A8 | donatjs-akademi | Aplikasi akademi | belum dicatat |
+| A9 | donatjs-niaga | Penjualan dan akuntansi | belum dicatat |
+| A10 | donatjs-shop | Toko daring | belum dicatat |
+| A11 | DonatSVG | Pustaka manipulasi SVG | belum dicatat |
+| A12 | donat | Repositori DonatJS | belum dicatat |
+| A13 | donatjs-dev | Belum diperiksa | belum dicatat |
+| A14 | donatjs-landing | Belum diperiksa | belum dicatat |
+| A15 | site-donat-new | Belum diperiksa | belum dicatat |
+
+Artefak dengan DOI (dari halaman profil dan README, belum diverifikasi ke arsipnya):
+
+- DonatJS Kasir, Zenodo: 10.5281/zenodo.20319532
+- OCW-PW, Figshare: 10.6084/m9.figshare.32400957
+
 ## Glosarium
 
 | Istilah | Arti dalam buku ini |
@@ -998,6 +1299,16 @@ Runeson, P., & Höst, M. (2009). Guidelines for conducting and reporting case st
 Sakimura, N., Bradley, J., & Agarwal, N. (2015). *Proof Key for Code Exchange by OAuth Public Clients* (RFC 7636). IETF.
 
 Sakimura, N., Bradley, J., Jones, M., de Medeiros, B., & Mortimore, C. (2014). *OpenID Connect Core 1.0*. OpenID Foundation.
+
+Sismadi, W. (2024). *Pengembangan aplikasi web modern dengan DonatJS: Panduan lengkap menggunakan pola MVC*. P4I.
+
+Sismadi, W., Darmawan, I., Wahyudi, W., & Nicolas, P. P. (2021). Implementasi pengembangan aplikasi ujian online menggunakan KTUPAD MVC framework. *Jurnal Ekonomi Manajemen Sistem Informasi, 2*(4), 433–446. https://doi.org/10.31933/jemsi.v2i4.437
+
+Sismadi, W., Martono, B. A., Susanto, Y., & Muzaeni, A. (2025a). Perbandingan performa framework MVC dalam sistem kehadiran berbasis pengenalan wajah. *EDUTECH: Jurnal Inovasi Pendidikan Berbantuan Teknologi, 5*(1), 1–7. https://doi.org/10.51878/edutech.v5i1.4405
+
+Sismadi, W., Martono, B. A., Hartini, E. F., & Putri, D. W. (2025b). Implementasi arsitektur microservice pada aplikasi bank sampah digital berbasis DonatJS. *Cendekia: Jurnal Ilmu Pengetahuan, 5*(4), 1874–1882. https://doi.org/10.51878/cendekia.v5i4.7140
+
+Sismadi, W., Riadi, I., & Murinto. (2026). Penerapan presensi daring berbasis WebAssembly dan microservices untuk pengenalan wajah pada learning management system. *EDUTECH: Jurnal Inovasi Pendidikan Berbantuan Teknologi, 6*(2), 318–331. https://doi.org/10.51878/edutech.v6i2.9474
 
 Sismadi, W. (2026). *Template aplikasi web DonatJS*. https://app.donat.id (diakses 27 Desember 2026).
 
